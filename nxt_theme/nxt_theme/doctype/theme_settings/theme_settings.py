@@ -384,7 +384,7 @@ def get_default_workspace_mappings_data():
 		("Gas Operations", "Gas Operations"),
 		("Container Rental System", "Container Rental System"),
 		("Party Bookings", "Party Bookings"),
-		("Car Care", "Car Care"),
+		("Car Care", "حماية السيارات"),
 		("POSNext", "POSNext"),
 		("Whatsapp", "Whatsapp"),
 		("ZATCA", "ZATCA"),
