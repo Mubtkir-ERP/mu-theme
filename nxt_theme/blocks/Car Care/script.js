@@ -916,7 +916,7 @@
 
           sAr: [
             "اضغط «استلام سيارة جديد»",
-            "اختر العميل وبيانات المركبة (رقم اللوحة، الموديل، اللون)",
+            "اختر العميل ثم اختر السيارة المسجلة له",
             "سجل قراءة العداد ومستوى الوقود وحالة الفحص الخارجي",
             "حدد الخدمات وباقات الحماية المطلوبة",
             "احفظ النموذج واطبع سند الاستلام للعميل"
@@ -924,10 +924,53 @@
 
           sEn: [
             "Click «New Vehicle Reception»",
-            "Select customer and vehicle details (Plate, Model, Color)",
+            "Select customer then choose their registered vehicle",
             "Record odometer, fuel level and inspection marks",
             "Select requested services and protection packages",
             "Save and print reception receipt for customer"
+          ]
+        },
+
+        {
+          doctype:
+            "Customer Vehicle",
+
+          icon:
+            "🚘",
+
+          labelAr:
+            "سيارة العميل",
+
+          labelEn:
+            "Customer Vehicle",
+
+          cf: {},
+
+          sfx: {
+            ar: "مركبة",
+            en: "Vehicle"
+          },
+
+          dAr:
+            "تسجيل سيارات العملاء وأرقام اللوحات والموديل واللون ورقم الهيكل وربطها بالعميل.",
+
+          dEn:
+            "Register customer vehicles, plate numbers, make, model, color, and VIN linked to customer.",
+
+          sAr: [
+            "اضغط «سيارة عميل جديدة»",
+            "اختر العميل",
+            "أدخل نوع وموديل ولون ورقم لوحة السيارة",
+            "أدخل رقم الهيكل (VIN) إن وجد",
+            "احفظ السجل لاستخدامه مباشرة في كروت الاستلام"
+          ],
+
+          sEn: [
+            "Click «New Customer Vehicle»",
+            "Select customer",
+            "Enter vehicle make, model, color, and plate number",
+            "Enter chassis / VIN number if available",
+            "Save record to select it directly in vehicle reception"
           ]
         },
 

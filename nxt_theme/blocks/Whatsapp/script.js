@@ -787,9 +787,7 @@
 
     new Set([
 
-      "WhatsApp Settings",
-
-      "Mubtkir API Server"
+      "WhatsApp Settings"
 
     ]);
 
