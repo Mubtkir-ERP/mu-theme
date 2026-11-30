@@ -100,24 +100,14 @@
 
   const quickActionButtons = [
     {
-      doctype: "Vehicle Reception",
-      labelAr: "استلام السيارة",
-      labelEn: "Vehicle Reception"
-    },
-    {
       doctype: "Customer Vehicle",
-      labelAr: "سيارة العميل",
-      labelEn: "Customer Vehicle"
+      labelAr: "سيارة جديدة",
+      labelEn: "New Vehicle"
     },
     {
-      doctype: "Customer",
-      labelAr: "العملاء",
-      labelEn: "Customers"
-    },
-    {
-      doctype: "Sales Invoice",
-      labelAr: "فاتورة مبيعات",
-      labelEn: "Sales Invoice"
+      doctype: "Vehicle Reception",
+      labelAr: "استلام سيارة",
+      labelEn: "Vehicle Reception"
     },
     {
       doctype: "Quotation",
@@ -125,9 +115,9 @@
       labelEn: "Quotation"
     },
     {
-      doctype: "Sales Order",
-      labelAr: "طلب مبيعات",
-      labelEn: "Sales Order"
+      doctype: "Sales Invoice",
+      labelAr: "فاتورة مبيعات",
+      labelEn: "Sales Invoice"
     }
   ];
 

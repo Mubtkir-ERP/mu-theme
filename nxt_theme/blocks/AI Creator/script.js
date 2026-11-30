@@ -135,6 +135,14 @@
       doctype: "AI Action Log",
       hasCount: true,
     },
+    {
+      name: "AI Template",
+      labelAr: "قوالب التخصيص",
+      labelEn: "AI Template",
+      type: "doctype",
+      doctype: "AI Template",
+      hasCount: true,
+    },
   ];
 
   const cards = [
@@ -186,17 +194,6 @@
           summaryEn: "Deploy unified customizations across multiple client sites with compatibility checks.",
           stepsAr: ["اختر القالب أو التخصيص المطلوب", "حدد المواقع المستهدفة", "نفّذ معاينة التوافق ثم ابدأ النشر"],
           stepsEn: ["Select template or customization", "Choose target client sites", "Run compatibility check and deploy"],
-        },
-        {
-          name: "AI Import",
-          labelAr: "الاستيراد الجماعي",
-          labelEn: "AI Import",
-          routeType: "List",
-          target: "AI Import",
-          summaryAr: "استيراد جماعي للبيانات من Excel/CSV مع ربط الحقول والمعاينة قبل الاعتماد.",
-          summaryEn: "Bulk Excel/CSV data import with smart field mapping and preview.",
-          stepsAr: ["ارفع ملف البيانات", "راجع خريطة الحقول", "نفّذ المعاينة ثم استورد البيانات"],
-          stepsEn: ["Upload Excel/CSV file", "Review field mappings", "Preview and execute import"],
         },
       ],
     },
