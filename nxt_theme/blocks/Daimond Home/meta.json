@@ -1,5 +1,7 @@
 {
-  "name": "Home",
+  "name": "Daimond Home",
+  "custom_block_name": "Daimond Home",
+  "label": "Daimond Home",
   "owner": "Administrator",
   "docstatus": 0,
   "roles": []
