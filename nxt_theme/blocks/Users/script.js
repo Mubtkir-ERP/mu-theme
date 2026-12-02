@@ -718,6 +718,10 @@
       frappe.set_route("permission-manager");
       return;
     }
+    if (name === "User Permissions") {
+      frappe.set_route("List", "User Permission");
+      return;
+    }
     if (name === "Role Permission for Page and Report") {
       frappe.set_route("role-permission-for-page-and-report");
       return;
