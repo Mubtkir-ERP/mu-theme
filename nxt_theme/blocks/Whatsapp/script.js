@@ -492,7 +492,7 @@
 
             "Whatsapp Instance",
 
-            "Mubtkir API Server"
+            "Evolution Server"
 
           ]
 
@@ -677,7 +677,7 @@
 
 
 
-    "Mubtkir API Server":
+    "Evolution Server":
 
       "خادم Mubtkir API",
 
@@ -980,7 +980,7 @@
 
 
 
-    "Mubtkir API Server": {
+    "Evolution Server": {
 
 
 
