@@ -1,0 +1,335 @@
+- generic [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - generic [ref=f2e6]:
+        - link "الرؤية الذكية المبتكرة" [ref=f2e7] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f2e9] [cursor=pointer]:
+          - /url: ""
+      - region "scrollable content" [ref=f2e16]:
+        - list [ref=f2e18]:
+          - listitem [ref=f2e19]: ... Public
+          - listitem [ref=f2e20]:
+            - link "الصفحة الرئيسية" [ref=f2e21] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e28]:
+            - link "المشتريات" [ref=f2e29] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e35]:
+            - link "المبيعات" [ref=f2e36] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e41]:
+            - link "المخزون" [ref=f2e42] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e48]:
+            - link "الحسابات" [ref=f2e49] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e56]:
+              - listitem [ref=f2e57]:
+                - link "المدفوعات" [ref=f2e59] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e63]:
+                - link "المقبوضات" [ref=f2e65] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e69]:
+                - link "التقارير المالية" [ref=f2e71] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f2e76]:
+            - link "الأصول" [ref=f2e77] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e82]:
+            - link "المستخدمين" [ref=f2e83] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e90]:
+            - link "التصنيع" [ref=f2e91] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e105]:
+              - listitem [ref=f2e106]:
+                - link "جودة" [ref=f2e108] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f2e113]:
+            - link "مشاريع" [ref=f2e114] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e118]:
+            - link "علاقات العملاء" [ref=f2e119] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e124]:
+            - link "الدعم" [ref=f2e125] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e129]:
+            - link "الموقع" [ref=f2e130] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e135]:
+            - link "أدوات" [ref=f2e136] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e140]:
+            - link "إعدادات البرنامج" [ref=f2e141] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e145]:
+              - listitem [ref=f2e146]:
+                - link "ZATCA" [ref=f2e148] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e153]:
+                - link "تكامل نظام Mubtkir ERP" [ref=f2e155] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e159]:
+                - link "الاندماج" [ref=f2e161] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e165]:
+                - link "بناء برمجيات" [ref=f2e167] [cursor=pointer]:
+                  - /url: javascript:;
+    - generic [ref=f2e173]:
+      - navigation "breadcrumb":
+        - list
+      - generic [ref=f2e175] [cursor=pointer]:
+        - generic [ref=f2e179]: بحث سريع...
+        - generic [ref=f2e180]: Ctrl / ⌘ + G
+      - generic [ref=f2e181]:
+        - generic [ref=f2e182]:
+          - link [ref=f2e183] [cursor=pointer]:
+            - /url: javascript:;
+          - link "اعدادات الثيم" [ref=f2e187] [cursor=pointer]:
+            - /url: /app/theme-settings
+        - link [ref=f2e192] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f2e198] [cursor=pointer]:
+          - /url: javascript:;
+        - button "a" [ref=f2e203] [cursor=pointer]:
+          - generic "admin" [ref=f2e204]:
+            - generic "admin" [ref=f2e205]: a
+  - generic [ref=f2e207]:
+    - generic [ref=f2e209]:
+      - heading "المبيعات" [level=3] [ref=f2e249] [cursor=pointer]
+      - generic [ref=f2e224]:
+        - generic [ref=f2e262]:
+          - generic [ref=f2e263]:
+            - heading "الإحصائيات" [level=2] [ref=f2e264]
+            - generic [ref=f2e265]:
+              - generic [ref=f2e266]:
+                - generic [ref=f2e267]: 📄
+                - generic [ref=f2e268]:
+                  - generic [ref=f2e269]: "0"
+                  - generic [ref=f2e270]: عروض أسعار معلقة
+              - generic [ref=f2e271]:
+                - generic [ref=f2e272]: 📦
+                - generic [ref=f2e273]:
+                  - generic [ref=f2e274]: "0"
+                  - generic [ref=f2e275]: أوامر بيع قيد التنفيذ
+              - generic [ref=f2e276]:
+                - generic [ref=f2e277]: 🧾
+                - generic [ref=f2e278]:
+                  - generic [ref=f2e279]: "3"
+                  - generic [ref=f2e280]: فواتير بانتظار التحصيل
+              - generic [ref=f2e281]:
+                - generic [ref=f2e282]: 👥
+                - generic [ref=f2e283]:
+                  - generic [ref=f2e284]: "5"
+                  - generic [ref=f2e285]: إجمالي العملاء
+          - generic [ref=f2e286]:
+            - heading "الاختصارات" [level=2] [ref=f2e287]
+            - generic [ref=f2e288]:
+              - button "عميل جديد" [ref=f2e289] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f2e290]: +
+              - button "عرض سعر جديد" [ref=f2e292] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f2e293]: +
+              - button "أمر بيع جديد" [ref=f2e295] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f2e296]: +
+              - button "فاتورة مبيعات جديدة" [ref=f2e298] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f2e299]: +
+          - generic [ref=f2e301]:
+            - generic [ref=f2e302]:
+              - heading "البيانات الأساسية والإعدادات" [level=2] [ref=f2e303]
+              - generic [ref=f2e304]:
+                - article [ref=f2e305]:
+                  - button "المبيعات" [ref=f2e306]:
+                    - generic [aria-hidden] [ref=f2e307]: 💼
+                  - generic [ref=f2e309]:
+                    - generic [ref=f2e310]:
+                      - button "العميل" [ref=f2e311] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e313]: ←
+                      - button "تفاصيل" [ref=f2e314] [cursor=pointer]
+                    - generic [ref=f2e315]:
+                      - button "عرض سعر" [ref=f2e316] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e318]: ←
+                      - button "تفاصيل" [ref=f2e319] [cursor=pointer]
+                    - generic [ref=f2e320]:
+                      - button "طلب مبيعات" [ref=f2e321] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e323]: ←
+                      - button "تفاصيل" [ref=f2e324] [cursor=pointer]
+                    - generic [ref=f2e325]:
+                      - button "فاتورة مبيعات" [ref=f2e326] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e328]: ←
+                      - button "تفاصيل" [ref=f2e329] [cursor=pointer]
+                    - generic [ref=f2e330]:
+                      - button "أمر توريد شامل" [ref=f2e331] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e333]: ←
+                      - button "تفاصيل" [ref=f2e334] [cursor=pointer]
+                    - generic [ref=f2e335]:
+                      - button "شريك مبيعات" [ref=f2e336] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e338]: ←
+                      - button "تفاصيل" [ref=f2e339] [cursor=pointer]
+                    - generic [ref=f2e340]:
+                      - button "مندوب مبيعات" [ref=f2e341] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e343]: ←
+                      - button "تفاصيل" [ref=f2e344] [cursor=pointer]
+                - article [ref=f2e345]:
+                  - button "العميل" [ref=f2e346]:
+                    - generic [aria-hidden] [ref=f2e347]: 👥
+                  - generic [ref=f2e349]:
+                    - generic [ref=f2e350]:
+                      - button "العميل" [ref=f2e351] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e353]: ←
+                      - button "تفاصيل" [ref=f2e354] [cursor=pointer]
+                    - generic [ref=f2e355]:
+                      - button "مجموعة العملاء" [ref=f2e356] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e358]: ←
+                      - button "تفاصيل" [ref=f2e359] [cursor=pointer]
+                    - generic [ref=f2e360]:
+                      - button "جهة الاتصال" [ref=f2e361] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e363]: ←
+                      - button "تفاصيل" [ref=f2e364] [cursor=pointer]
+                    - generic [ref=f2e365]:
+                      - button "العنوان" [ref=f2e366] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e368]: ←
+                      - button "تفاصيل" [ref=f2e369] [cursor=pointer]
+                    - generic [ref=f2e370]:
+                      - button "المنطقة الجغرافية" [ref=f2e371] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e373]: ←
+                      - button "تفاصيل" [ref=f2e374] [cursor=pointer]
+                - article [ref=f2e375]:
+                  - button "المنتجات والتسعير" [ref=f2e376]:
+                    - generic [aria-hidden] [ref=f2e377]: 🏷️
+                  - generic [ref=f2e379]:
+                    - generic [ref=f2e380]:
+                      - button "المنتج" [ref=f2e381] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e383]: ←
+                      - button "تفاصيل" [ref=f2e384] [cursor=pointer]
+                    - generic [ref=f2e385]:
+                      - button "سعر المنتج" [ref=f2e386] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e388]: ←
+                      - button "تفاصيل" [ref=f2e389] [cursor=pointer]
+                    - generic [ref=f2e390]:
+                      - button "قائمة الأسعار" [ref=f2e391] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e393]: ←
+                      - button "تفاصيل" [ref=f2e394] [cursor=pointer]
+                    - generic [ref=f2e395]:
+                      - button "مجموعة المنتجات" [ref=f2e396] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e398]: ←
+                      - button "تفاصيل" [ref=f2e399] [cursor=pointer]
+                    - generic [ref=f2e400]:
+                      - button "حزمة المنتجات" [ref=f2e401] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e403]: ←
+                      - button "تفاصيل" [ref=f2e404] [cursor=pointer]
+                    - generic [ref=f2e405]:
+                      - button "خطة العروض الترويجية" [ref=f2e406] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e408]: ←
+                      - button "تفاصيل" [ref=f2e409] [cursor=pointer]
+                    - generic [ref=f2e410]:
+                      - button "قاعدة التسعير" [ref=f2e411] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e413]: ←
+                      - button "تفاصيل" [ref=f2e414] [cursor=pointer]
+                    - generic [ref=f2e415]:
+                      - button "قاعدة الشحن" [ref=f2e416] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e418]: ←
+                      - button "تفاصيل" [ref=f2e419] [cursor=pointer]
+                    - generic [ref=f2e420]:
+                      - button "كود الخصم" [ref=f2e421] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e423]: ←
+                      - button "تفاصيل" [ref=f2e424] [cursor=pointer]
+                - article [ref=f2e425]:
+                  - button "الإعدادات" [ref=f2e426]:
+                    - generic [aria-hidden] [ref=f2e427]: ⚙️
+                  - generic [ref=f2e429]:
+                    - generic [ref=f2e430]:
+                      - button "إعدادات المبيعات" [ref=f2e431] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e433]: ←
+                      - button "تفاصيل" [ref=f2e434] [cursor=pointer]
+                    - generic [ref=f2e435]:
+                      - button "قالب الشروط والأحكام" [ref=f2e436] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e438]: ←
+                      - button "تفاصيل" [ref=f2e439] [cursor=pointer]
+                    - generic [ref=f2e440]:
+                      - button "قالب ضرائب ورسوم المبيعات" [ref=f2e441] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e443]: ←
+                      - button "تفاصيل" [ref=f2e444] [cursor=pointer]
+                    - generic [ref=f2e445]:
+                      - button "مصدر العميل المحتمل" [ref=f2e446] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e448]: ←
+                      - button "تفاصيل" [ref=f2e449] [cursor=pointer]
+                    - generic [ref=f2e450]:
+                      - button "الحملة التسويقية" [ref=f2e451] [cursor=pointer]:
+                        - generic [aria-hidden] [ref=f2e453]: ←
+                      - button "تفاصيل" [ref=f2e454] [cursor=pointer]
+            - generic [ref=f2e455]:
+              - heading "التقارير" [level=2] [ref=f2e456]
+              - generic [ref=f2e457]:
+                - article [ref=f2e458]:
+                  - button "التقارير الرئيسية" [ref=f2e459]:
+                    - generic [aria-hidden] [ref=f2e460]: 📊
+                  - generic [ref=f2e462]:
+                    - button "تحليلات المبيعات" [ref=f2e464] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e466]: ←
+                    - button "تحليل طلبات المبيعات" [ref=f2e468] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e470]: ←
+                    - button "قمع المبيعات" [ref=f2e472] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e474]: ←
+                    - button "اتجاهات طلبات المبيعات" [ref=f2e476] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e478]: ←
+                    - button "اتجاهات عروض الأسعار" [ref=f2e480] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e482]: ←
+                    - button "اكتساب وولاء العملاء" [ref=f2e484] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e486]: ←
+                    - button "العملاء غير النشطين" [ref=f2e488] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e490]: ←
+                    - button "ملخص معاملات مندوبي المبيعات" [ref=f2e492] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e494]: ←
+                    - button "سجل المبيعات حسب المنتج" [ref=f2e496] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e498]: ←
+                - article [ref=f2e499]:
+                  - button "تقارير أخرى" [ref=f2e500]:
+                    - generic [aria-hidden] [ref=f2e501]: 📑
+                  - generic [ref=f2e503]:
+                    - button "عناوين وجهات اتصال العملاء" [ref=f2e505] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e507]: ←
+                    - button "المخزون المتاح لمنتجات التعبئة" [ref=f2e509] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e511]: ←
+                    - button "منتجات طلبات البيع المعلقة لطلب الشراء" [ref=f2e513] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e515]: ←
+                    - button "اتجاهات أذون التسليم" [ref=f2e517] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e519]: ←
+                    - button "اتجاهات فواتير المبيعات" [ref=f2e521] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e523]: ←
+                    - button "رصيد العميل الدائن" [ref=f2e525] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e527]: ←
+                    - button "عملاء بدون حركات بيع" [ref=f2e529] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e531]: ←
+                    - button "عمولة شركاء المبيعات" [ref=f2e533] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e535]: ←
+                    - button "انحراف أهداف المناطق حسب مجموعة المنتجات" [ref=f2e537] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e539]: ←
+                    - button "انحراف أهداف المندوبين حسب مجموعة المنتجات" [ref=f2e541] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e543]: ←
+                    - button "انحراف أهداف الشركاء حسب مجموعة المنتجات" [ref=f2e545] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e547]: ←
+          - generic [ref=f2e549]:
+            - generic [ref=f2e550]:
+              - generic [ref=f2e551]: 📞
+              - generic [ref=f2e552]: "الهاتف الموحد:"
+              - link "+966126810486" [ref=f2e553] [cursor=pointer]:
+                - /url: https://wa.me/966126810486
+            - generic [ref=f2e554]: "|"
+            - generic [ref=f2e555]:
+              - generic [ref=f2e556]: ✉️
+              - generic [ref=f2e557]: "البريد الإلكتروني:"
+              - link "sales@mubtkir.com" [ref=f2e558] [cursor=pointer]:
+                - /url: mailto:sales@mubtkir.com
+            - generic [ref=f2e559]: "|"
+            - generic [ref=f2e560]:
+              - generic [ref=f2e561]: 🌐
+              - generic [ref=f2e562]: "الموقع:"
+              - link "www.mubtkir.com" [ref=f2e563] [cursor=pointer]:
+                - /url: https://www.mubtkir.com
+        - generic [ref=f2e242]:
+          - button "جديد" [ref=f2e243] [cursor=pointer]
+          - button "تعديل" [ref=f2e246] [cursor=pointer]
+    - contentinfo

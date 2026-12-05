@@ -1,0 +1,296 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]:
+        - generic [ref=f1e6]:
+          - link "الرؤية الذكية المبتكرة" [ref=f1e7] [cursor=pointer]:
+            - /url: ""
+          - link [ref=f1e9] [cursor=pointer]:
+            - /url: ""
+        - region "scrollable content" [ref=f1e111]:
+          - list [ref=f1e113]:
+            - listitem [ref=f1e114]: Public
+            - listitem [ref=f1e115]:
+              - link "الصفحة الرئيسية" [ref=f1e12] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e121]:
+              - link "المشتريات" [ref=f1e15] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e126]:
+              - link "المبيعات" [ref=f1e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e130]:
+              - link "المخزون" [ref=f1e21] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e135]:
+              - link "الحسابات" [ref=f1e24] [cursor=pointer]:
+                - /url: javascript:;
+              - list [ref=f1e27]:
+                - listitem [ref=f1e141]:
+                  - link "المدفوعات" [ref=f1e28] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f1e145]:
+                  - link "المقبوضات" [ref=f1e31] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f1e149]:
+                  - link "التقارير المالية" [ref=f1e34] [cursor=pointer]:
+                    - /url: javascript:;
+            - listitem [ref=f1e154]:
+              - link "الأصول" [ref=f1e37] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e158]:
+              - link "المستخدمين" [ref=f1e40] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e164]:
+              - link "التصنيع" [ref=f1e43] [cursor=pointer]:
+                - /url: javascript:;
+              - list [ref=f1e46]:
+                - listitem [ref=f1e177]:
+                  - link "جودة" [ref=f1e47] [cursor=pointer]:
+                    - /url: javascript:;
+            - listitem [ref=f1e182]:
+              - link "مشاريع" [ref=f1e50] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e185]:
+              - link "علاقات العملاء" [ref=f1e53] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e189]:
+              - link "الدعم" [ref=f1e56] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e192]:
+              - link "الموقع" [ref=f1e59] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e196]:
+              - link "أدوات" [ref=f1e62] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f1e199]:
+              - link "إعدادات البرنامج" [ref=f1e65] [cursor=pointer]:
+                - /url: javascript:;
+              - list [ref=f1e68]:
+                - listitem [ref=f1e201]:
+                  - link "ZATCA" [ref=f1e69] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f1e206]:
+                  - link "تكامل نظام Mubtkir ERP" [ref=f1e72] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f1e210]:
+                  - link "الاندماج" [ref=f1e75] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f1e214]:
+                  - link "بناء برمجيات" [ref=f1e78] [cursor=pointer]:
+                    - /url: javascript:;
+      - generic [ref=f1e83]:
+        - navigation "breadcrumb":
+          - list
+        - generic [ref=f1e85] [cursor=pointer]:
+          - generic [ref=f1e87]: بحث سريع...
+          - generic [ref=f1e88]: Ctrl / ⌘ + G
+        - generic [ref=f1e89]:
+          - generic [ref=f1e90]:
+            - link [ref=f1e91] [cursor=pointer]:
+              - /url: javascript:;
+            - link [ref=f1e92] [cursor=pointer]:
+              - /url: javascript:;
+            - link "اعدادات الثيم" [ref=f1e93] [cursor=pointer]:
+              - /url: /app/theme-settings
+          - link "Switch Company" [ref=f1e95] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f1e98] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f1e100] [cursor=pointer]:
+            - /url: javascript:;
+          - button "a" [ref=f1e243] [cursor=pointer]:
+            - generic "admin" [ref=f1e244]:
+              - generic "admin" [ref=f1e245]: a
+    - generic [ref=f1e246]:
+      - generic [ref=f1e248]:
+        - heading "الصفحة الرئيسية" [level=3] [ref=f1e256] [cursor=pointer]
+        - generic [ref=f1e263]:
+          - generic [ref=f1e276]:
+            - generic [ref=f1e277]:
+              - heading "الإحصائيات" [level=2] [ref=f1e278]
+              - generic [ref=f1e279]:
+                - generic [ref=f1e280]:
+                  - generic [ref=f1e281]: 📈
+                  - generic [ref=f1e282]:
+                    - generic [ref=f1e283]: 2,012.50 ر.س
+                    - generic [ref=f1e284]: إجمالي المبيعات
+                - generic [ref=f1e285]:
+                  - generic [ref=f1e286]: 📉
+                  - generic [ref=f1e287]:
+                    - generic [ref=f1e288]: 51,589.00 ر.س
+                    - generic [ref=f1e289]: إجمالي المشتريات
+                - generic [ref=f1e290]:
+                  - generic [ref=f1e291]: 💵
+                  - generic [ref=f1e292]:
+                    - generic [ref=f1e293]: "-1,650.00 ر.س"
+                    - generic [ref=f1e294]: رصيد الصندوق
+                - generic [ref=f1e295]:
+                  - generic [ref=f1e296]: 🏦
+                  - generic [ref=f1e297]:
+                    - generic [ref=f1e298]: 172.50 ر.س
+                    - generic [ref=f1e299]: رصيد البنك
+            - generic [ref=f1e300]:
+              - generic [ref=f1e301]:
+                - heading "🛒 المبيعات" [level=2] [ref=f1e302]
+                - generic [ref=f1e303]:
+                  - generic [ref=f1e304]:
+                    - generic [ref=f1e305] [cursor=pointer]:
+                      - generic [ref=f1e306]: 📋
+                      - generic [ref=f1e307]: عرض سعر
+                      - generic [ref=f1e308]: 3 مفتوح
+                    - paragraph [ref=f1e309]: إنشاء عروض أسعار احترافية للعملاء مع المنتجات والأسعار.
+                    - button "📖 شرح الخطوات" [ref=f1e310] [cursor=pointer]
+                  - generic [ref=f1e311]:
+                    - generic [ref=f1e312] [cursor=pointer]:
+                      - generic [ref=f1e313]: 🧾
+                      - generic [ref=f1e314]: فاتورة مبيعات
+                      - generic [ref=f1e315]: 1 مدفوعة
+                    - paragraph [ref=f1e316]: إصدار فواتير مبيعات مع الضرائب وربطها بالحسابات تلقائياً.
+                    - button "📖 شرح الخطوات" [ref=f1e317] [cursor=pointer]
+                  - generic [ref=f1e318]:
+                    - generic [ref=f1e319] [cursor=pointer]:
+                      - generic [ref=f1e320]: 👤
+                      - generic [ref=f1e321]: العميل
+                      - generic [ref=f1e322]: "5"
+                    - paragraph [ref=f1e323]: "تعريف بيانات العملاء: الاسم، المجموعة، العملة، وشروط الدفع."
+                    - button "📖 شرح الخطوات" [ref=f1e324] [cursor=pointer]
+              - generic [ref=f1e325]:
+                - heading "📦 المخزون" [level=2] [ref=f1e326]
+                - generic [ref=f1e327]:
+                  - generic [ref=f1e328]:
+                    - generic [ref=f1e329] [cursor=pointer]:
+                      - generic [ref=f1e330]: 📦
+                      - generic [ref=f1e331]: منتج
+                      - generic [ref=f1e332]: 22 متاح
+                    - paragraph [ref=f1e333]: تعريف المنتجات (منتجات، خدمات، مواد خام) مع التسعير.
+                    - button "📖 شرح الخطوات" [ref=f1e334] [cursor=pointer]
+                  - generic [ref=f1e335]:
+                    - generic [ref=f1e336] [cursor=pointer]:
+                      - generic [ref=f1e337]: 📁
+                      - generic [ref=f1e338]: تصنيف المنتجات
+                      - generic [ref=f1e339]: "6"
+                    - paragraph [ref=f1e340]: تصنيف المنتجات في مجموعات هرمية لتنظيم المنتجات.
+                    - button "📖 شرح الخطوات" [ref=f1e341] [cursor=pointer]
+                  - generic [ref=f1e342]:
+                    - generic [ref=f1e343] [cursor=pointer]:
+                      - generic [ref=f1e344]: 🔄
+                      - generic [ref=f1e345]: إدخال مخزون
+                      - generic [ref=f1e346]: "0"
+                    - paragraph [ref=f1e347]: "تسجيل حركات المخزون: استلام، إصدار، تحويل، إنتاج."
+                    - button "📖 شرح الخطوات" [ref=f1e348] [cursor=pointer]
+              - generic [ref=f1e349]:
+                - heading "🏪 المشتريات" [level=2] [ref=f1e350]
+                - generic [ref=f1e351]:
+                  - generic [ref=f1e352]:
+                    - generic [ref=f1e353] [cursor=pointer]:
+                      - generic [ref=f1e354]: 📦
+                      - generic [ref=f1e355]: أمر شراء
+                      - generic [ref=f1e356]: "2"
+                    - paragraph [ref=f1e357]: إصدار أوامر شراء رسمية للموردين مع المنتجات والأسعار.
+                    - button "📖 شرح الخطوات" [ref=f1e358] [cursor=pointer]
+                  - generic [ref=f1e359]:
+                    - generic [ref=f1e360] [cursor=pointer]:
+                      - generic [ref=f1e361]: 🧾
+                      - generic [ref=f1e362]: فاتورة مشتريات
+                      - generic [ref=f1e363]: 1 مدفوعة
+                    - paragraph [ref=f1e364]: تسجيل فواتير الموردين مع ربطها بالحسابات تلقائياً.
+                    - button "📖 شرح الخطوات" [ref=f1e365] [cursor=pointer]
+                  - generic [ref=f1e366]:
+                    - generic [ref=f1e367] [cursor=pointer]:
+                      - generic [ref=f1e368]: 🏭
+                      - generic [ref=f1e369]: المورد
+                      - generic [ref=f1e370]: "3"
+                    - paragraph [ref=f1e371]: "تعريف بيانات الموردين: الاسم، المجموعة، العملة، وشروط الدفع."
+                    - button "📖 شرح الخطوات" [ref=f1e372] [cursor=pointer]
+              - generic [ref=f1e373]:
+                - heading "🏛️ المحاسبة" [level=2] [ref=f1e374]
+                - generic [ref=f1e375]:
+                  - generic [ref=f1e376]:
+                    - generic [ref=f1e377] [cursor=pointer]:
+                      - generic [ref=f1e378]: 📝
+                      - generic [ref=f1e379]: قيد يومية
+                      - generic [ref=f1e380]: "2"
+                    - paragraph [ref=f1e381]: تسجيل القيود المحاسبية اليدوية (مدين ودائن) للتسويات والتعديلات.
+                    - button "📖 شرح الخطوات" [ref=f1e382] [cursor=pointer]
+                  - generic [ref=f1e383]:
+                    - generic [ref=f1e384] [cursor=pointer]:
+                      - generic [ref=f1e385]: 💰
+                      - generic [ref=f1e386]: سندات القبض والصرف
+                      - generic [ref=f1e387]: "1"
+                    - paragraph [ref=f1e388]: تسجيل المدفوعات الواردة والصادرة مع ربطها بالفواتير تلقائياً.
+                    - button "📖 شرح الخطوات" [ref=f1e389] [cursor=pointer]
+                  - generic [ref=f1e390]:
+                    - generic [ref=f1e391] [cursor=pointer]:
+                      - generic [ref=f1e392]: 🏛️
+                      - generic [ref=f1e393]: دليل الحسابات
+                      - generic [ref=f1e394]: "88"
+                    - paragraph [ref=f1e395]: الهيكل الشجري لجميع الحسابات المالية.
+                    - button "📖 شرح الخطوات" [ref=f1e396] [cursor=pointer]
+              - generic [ref=f1e397]:
+                - heading "📊 التقارير" [level=2] [ref=f1e398]
+                - generic [ref=f1e399]:
+                  - generic [ref=f1e400]:
+                    - generic [ref=f1e401] [cursor=pointer]:
+                      - generic [ref=f1e402]: 📑
+                      - generic [ref=f1e403]: تقرير تحليل المبيعات
+                    - paragraph [ref=f1e404]: تقرير تحليلي يعرض بيانات المبيعات مع مقارنة شهرية.
+                    - button "📖 شرح الخطوات" [ref=f1e405] [cursor=pointer]
+                  - generic [ref=f1e406]:
+                    - generic [ref=f1e407] [cursor=pointer]:
+                      - generic [ref=f1e408]: 🧮
+                      - generic [ref=f1e409]: تقرير الضرائب
+                    - paragraph [ref=f1e410]: "ملخص الضرائب: ضريبة المبيعات والمشتريات والصافي المستحق."
+                    - button "📖 شرح الخطوات" [ref=f1e411] [cursor=pointer]
+                  - generic [ref=f1e412]:
+                    - generic [ref=f1e413] [cursor=pointer]:
+                      - generic [ref=f1e414]: 📒
+                      - generic [ref=f1e415]: دفتر الأستاذ العام
+                    - paragraph [ref=f1e416]: جميع القيود المحاسبية مع الأرصدة لكل حساب وتاريخ.
+                    - button "📖 شرح الخطوات" [ref=f1e417] [cursor=pointer]
+            - generic [ref=f1e419]:
+              - generic [ref=f1e420]:
+                - generic [ref=f1e421]: 📞
+                - generic [ref=f1e422]: "الهاتف الموحد:"
+                - link "+966126810486" [ref=f1e423] [cursor=pointer]:
+                  - /url: https://wa.me/966126810486
+              - generic [ref=f1e424]: "|"
+              - generic [ref=f1e425]:
+                - generic [ref=f1e426]: ✉️
+                - generic [ref=f1e427]: "البريد الإلكتروني:"
+                - link "sales@mubtkir.com" [ref=f1e428] [cursor=pointer]:
+                  - /url: mailto:sales@mubtkir.com
+              - generic [ref=f1e429]: "|"
+              - generic [ref=f1e430]:
+                - generic [ref=f1e431]: 🌐
+                - generic [ref=f1e432]: "الموقع:"
+                - link "www.mubtkir.com" [ref=f1e433] [cursor=pointer]:
+                  - /url: https://www.mubtkir.com
+          - generic [ref=f1e434]:
+            - button "جديد" [ref=f1e435] [cursor=pointer]
+            - button "تعديل" [ref=f1e438] [cursor=pointer]
+      - contentinfo
+  - generic [ref=f1e468]:
+    - generic [ref=f1e473]:
+      - combobox "بحث سريع..." [expanded] [active] [ref=f1e474]:
+        - listbox [ref=f1e475]:
+          - listitem [ref=f1e476] [cursor=pointer]:
+            - link "الصفحة الرئيسية مساحة العمل" [ref=f1e477]:
+              - /url: /app/Workspaces/Home
+          - listitem [ref=f1e479] [cursor=pointer]:
+            - link "مساحات العمل" [ref=f1e480]:
+              - /url: /app/Workspaces/Accounting
+          - listitem [ref=f1e481] [cursor=pointer]:
+            - link "شجرة" [ref=f1e482]:
+              - /url: /app/account/view/tree
+          - listitem [ref=f1e483] [cursor=pointer]:
+            - link "مساحات العمل" [ref=f1e484]:
+              - /url: /app/Workspaces/Accounting
+          - listitem [ref=f1e485] [cursor=pointer]:
+            - link "مساحات العمل" [ref=f1e486]:
+              - /url: /app/Workspaces/Accounting
+          - listitem [ref=f1e487] [cursor=pointer]:
+            - link "المساعدة في البحث" [ref=f1e488]:
+              - /url: "#"
+      - status [ref=f1e489]: 6 results found
+    - generic [ref=f1e490]: ESC

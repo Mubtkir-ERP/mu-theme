@@ -1,0 +1,107 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - link "الرؤية الذكية المبتكرة" [ref=f1e7] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f1e9] [cursor=pointer]:
+          - /url: ""
+      - generic [ref=f1e11]:
+        - list:
+          - listitem: ... Public
+          - listitem:
+            - link "الصفحة الرئيسية" [ref=f1e12] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "المشتريات" [ref=f1e15] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "المبيعات" [ref=f1e18] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "المخزون" [ref=f1e21] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "الحسابات" [ref=f1e24] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f1e27]:
+              - listitem:
+                - link "المدفوعات" [ref=f1e28] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem:
+                - link "المقبوضات" [ref=f1e31] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem:
+                - link "التقارير المالية" [ref=f1e34] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem:
+            - link "الأصول" [ref=f1e37] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "المستخدمين" [ref=f1e40] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "التصنيع" [ref=f1e43] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f1e46]:
+              - listitem:
+                - link "جودة" [ref=f1e47] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem:
+            - link "مشاريع" [ref=f1e50] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "علاقات العملاء" [ref=f1e53] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "الدعم" [ref=f1e56] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "الموقع" [ref=f1e59] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "أدوات" [ref=f1e62] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem:
+            - link "إعدادات البرنامج" [ref=f1e65] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f1e68]:
+              - listitem:
+                - link "ZATCA" [ref=f1e69] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem:
+                - link "تكامل نظام Mubtkir ERP" [ref=f1e72] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem:
+                - link "الاندماج" [ref=f1e75] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem:
+                - link "بناء برمجيات" [ref=f1e78] [cursor=pointer]:
+                  - /url: javascript:;
+    - generic [ref=f1e83]:
+      - navigation "breadcrumb":
+        - list
+      - generic [ref=f1e85] [cursor=pointer]:
+        - generic [ref=f1e87]: بحث سريع...
+        - generic [ref=f1e88]: Ctrl / ⌘ + G
+      - generic [ref=f1e89]:
+        - generic [ref=f1e90]:
+          - link [ref=f1e91] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f1e92] [cursor=pointer]:
+            - /url: javascript:;
+          - link "اعدادات الثيم" [ref=f1e93] [cursor=pointer]:
+            - /url: /app/theme-settings
+        - link "Switch Company" [ref=f1e95] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f1e98] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f1e100] [cursor=pointer]:
+          - /url: javascript:;
+        - button [ref=f1e102] [cursor=pointer]
+  - generic [ref=f1e103]:
+    - generic:
+      - generic [ref=f1e105]:
+        - generic:
+          - paragraph
+      - contentinfo

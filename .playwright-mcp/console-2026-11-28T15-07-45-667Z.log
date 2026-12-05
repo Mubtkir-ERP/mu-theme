@@ -1,0 +1,42 @@
+[    6953ms] [ERROR] [mubtkir] block error: SyntaxError: Failed to execute 'querySelector' on 'Document': '#' is not a valid selector.
+    at $ (https://mubtkir.com/wp-content/plugins/mubtkir-home/public/script.js?ver=1795353361:48:52)
+    at https://mubtkir.com/wp-content/plugins/mubtkir-home/public/script.js?ver=1795353361:348:49
+    at Array.map (<anonymous>)
+    at https://mubtkir.com/wp-content/plugins/mubtkir-home/public/script.js?ver=1795353361:348:23
+    at https://mubtkir.com/wp-content/plugins/mubtkir-home/public/script.js?ver=1795353361:502:3 @ https://mubtkir.com/wp-content/plugins/mubtkir-home/public/script.js?ver=1795353361:502
+[    7506ms] [WARNING] GSAP target .hero-badge not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7507ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7507ms] [WARNING] GSAP target .hero-lead not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7507ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7508ms] [WARNING] GSAP target .hero-ctas not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7508ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7508ms] [WARNING] GSAP target .hero-trust not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7508ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7508ms] [WARNING] GSAP target .hero-visual not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7508ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7509ms] [WARNING] GSAP target .floating-card not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7510ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7518ms] [WARNING] GSAP target .modules-list li not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7520ms] [WARNING] Element not found: .modules-list @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7521ms] [WARNING] GSAP target .sector-pill not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7522ms] [WARNING] Element not found: .sectors-list @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7522ms] [WARNING] GSAP target .duo-card.left not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7523ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7523ms] [WARNING] Element not found: .duo @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7524ms] [WARNING] GSAP target .duo-card.right not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7524ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7524ms] [WARNING] Element not found: .duo @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7524ms] [WARNING] GSAP target .duo-plus not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7524ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7525ms] [WARNING] Element not found: .duo @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7526ms] [WARNING] GSAP target .partner-logo not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7526ms] [WARNING] Element not found: .partners @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7526ms] [WARNING] GSAP target .faq-item not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7527ms] [WARNING] Element not found: .faq-list @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7527ms] [WARNING] GSAP target .final-cta h2, .final-cta p, .final-cta-buttons not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7528ms] [WARNING] Element not found: .final-cta @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js?ver=3.12.5:10
+[    7774ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7776ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7778ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7779ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10
+[    7780ms] [WARNING] GSAP target  not found. https://gsap.com @ https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js?ver=3.12.5:10

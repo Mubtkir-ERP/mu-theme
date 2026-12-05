@@ -1,0 +1,413 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e3]:
+    - generic [ref=f2e4]:
+      - generic [ref=f2e5]:
+        - generic [ref=f2e6]:
+          - link "الرؤية الذكية المبتكرة" [ref=f2e7] [cursor=pointer]:
+            - /url: ""
+          - link [ref=f2e9] [cursor=pointer]:
+            - /url: ""
+        - region "scrollable content" [ref=f2e16]:
+          - list [ref=f2e18]:
+            - listitem [ref=f2e19]: ... Public
+            - listitem [ref=f2e20]:
+              - link "الصفحة الرئيسية" [ref=f2e21] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e29]:
+              - link "المشتريات" [ref=f2e30] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e37]:
+              - link "المبيعات" [ref=f2e38] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e44]:
+              - link "المخزون" [ref=f2e45] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e52]:
+              - link "الحسابات" [ref=f2e53] [cursor=pointer]:
+                - /url: javascript:;
+              - list [ref=f2e62]:
+                - listitem [ref=f2e63]:
+                  - link "المدفوعات" [ref=f2e65] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f2e70]:
+                  - link "المقبوضات" [ref=f2e72] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f2e77]:
+                  - link "التقارير المالية" [ref=f2e79] [cursor=pointer]:
+                    - /url: javascript:;
+            - listitem [ref=f2e85]:
+              - link "الأصول" [ref=f2e86] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e92]:
+              - link "المستخدمين" [ref=f2e93] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e101]:
+              - link "التصنيع" [ref=f2e102] [cursor=pointer]:
+                - /url: javascript:;
+              - list [ref=f2e118]:
+                - listitem [ref=f2e119]:
+                  - link "جودة" [ref=f2e121] [cursor=pointer]:
+                    - /url: javascript:;
+            - listitem [ref=f2e127]:
+              - link "مشاريع" [ref=f2e128] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e133]:
+              - link "علاقات العملاء" [ref=f2e134] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e140]:
+              - link "الدعم" [ref=f2e141] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e146]:
+              - link "الموقع" [ref=f2e147] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e153]:
+              - link "أدوات" [ref=f2e154] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f2e159]:
+              - link "إعدادات البرنامج" [ref=f2e160] [cursor=pointer]:
+                - /url: javascript:;
+              - list [ref=f2e166]:
+                - listitem [ref=f2e167]:
+                  - link "ZATCA" [ref=f2e169] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f2e175]:
+                  - link "تكامل نظام Mubtkir ERP" [ref=f2e177] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f2e182]:
+                  - link "الاندماج" [ref=f2e184] [cursor=pointer]:
+                    - /url: javascript:;
+                - listitem [ref=f2e189]:
+                  - link "بناء برمجيات" [ref=f2e191] [cursor=pointer]:
+                    - /url: javascript:;
+      - generic [ref=f2e198]:
+        - navigation "breadcrumb" [ref=f2e244]:
+          - list [ref=f2e245]:
+            - listitem [ref=f2e673]:
+              - link "الحسابات" [ref=f2e674] [cursor=pointer]:
+                - /url: /app/accounting
+            - listitem [ref=f2e675]:
+              - link "فاتورة مبيعات" [ref=f2e676] [cursor=pointer]:
+                - /url: /app/sales-invoice
+        - generic [ref=f2e200] [cursor=pointer]:
+          - generic [ref=f2e204]: بحث سريع...
+          - generic [ref=f2e205]: Ctrl / ⌘ + G
+        - generic [ref=f2e206]:
+          - generic [ref=f2e207]:
+            - link [ref=f2e208] [cursor=pointer]:
+              - /url: javascript:;
+            - link [ref=f2e214] [cursor=pointer]:
+              - /url: javascript:;
+            - link "اعدادات الثيم" [ref=f2e218] [cursor=pointer]:
+              - /url: /app/theme-settings
+          - link "Switch Company" [ref=f2e223] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f2e229] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f2e235] [cursor=pointer]:
+            - /url: javascript:;
+          - button "a" [ref=f2e240] [cursor=pointer]:
+            - generic "admin" [ref=f2e241]:
+              - generic "admin" [ref=f2e242]: a
+    - generic [ref=f2e250]:
+      - generic [ref=f2e677]:
+        - generic [ref=f2e680]:
+          - generic [ref=f2e681]:
+            - button "تبديل الشريط الجانبي" [ref=f2e682] [cursor=pointer]
+            - 'heading "أبلغ عن: فاتورة مبيعات" [level=3] [ref=f2e688] [cursor=pointer]'
+          - generic [ref=f2e690]:
+            - button "عرض التقرير" [ref=f2e693] [cursor=pointer]
+            - generic [ref=f2e700]:
+              - button [ref=f2e702] [cursor=pointer]
+              - button "القائمة" [ref=f2e706] [cursor=pointer]
+              - button "إضافة فاتورة مبيعات" [ref=f2e710] [cursor=pointer]
+        - generic [ref=f2e717]:
+          - list [ref=f2e720]:
+            - generic [ref=f2e721]:
+              - listitem [ref=f2e722]: تقرير
+              - generic [ref=f2e723]:
+                - listitem [ref=f2e724]:
+                  - link "حدد تقرير" [ref=f2e725] [cursor=pointer]:
+                    - /url: "#"
+                - listitem
+            - generic [ref=f2e730]:
+              - listitem [ref=f2e731]: تصفية حسب
+              - generic [ref=f2e732]:
+                - generic [ref=f2e733]:
+                  - listitem [ref=f2e734]:
+                    - link "كلف إلى" [ref=f2e735] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=f2e740]:
+                    - link "منشئه بواسطه" [ref=f2e741] [cursor=pointer]:
+                      - /url: "#"
+                - listitem [ref=f2e746]: تعديل التصفية
+            - generic [ref=f2e747]:
+              - listitem [ref=f2e748]: حفظ التصفية
+              - listitem [ref=f2e749]:
+                - listitem [ref=f2e750]:
+                  - generic [ref=f2e751]:
+                    - generic [ref=f2e753]:
+                      - textbox "اسم الفلتر" [ref=f2e755]
+                      - paragraph
+                    - generic: undefined
+                - listitem
+          - generic [ref=f2e757]:
+            - generic [ref=f2e758]:
+              - generic [ref=f2e759]:
+                - generic [ref=f2e760]:
+                  - textbox "المعرف ID" [ref=f2e761]
+                  - generic: name
+                - generic [ref=f2e762]:
+                  - textbox "الاسم" [ref=f2e763]
+                  - generic: عنوان
+                - generic [ref=f2e764]:
+                  - generic [ref=f2e766]:
+                    - combobox "العميل" [ref=f2e767]
+                    - status [ref=f2e768]: Begin typing for results.
+                  - generic: customer
+                - generic [ref=f2e769]:
+                  - generic [ref=f2e771]:
+                    - combobox "شركة" [ref=f2e772]
+                    - status [ref=f2e773]: Begin typing for results.
+                  - generic: company
+                - generic [ref=f2e774]:
+                  - combobox [ref=f2e775]:
+                    - option [selected]
+                    - option "مسودة"
+                    - option "مرتجعة"
+                    - option "إشعار دائن"
+                    - option "مسجلة"
+                    - option "مدفوعة"
+                    - option "مدفوعة جزئيا"
+                    - option "غير مدفوعة"
+                    - option "غير مدفوعة ومخصومة"
+                    - option "مدفوعة جزئيا ومخفضة"
+                    - option "المتأخرة و مخفضة"
+                    - option "آجلة"
+                    - option "تم الالغاء"
+                    - option "سند تحويل داخلي"
+                  - generic: status
+                  - generic: الحالة
+              - generic [ref=f2e776]:
+                - generic [ref=f2e778]:
+                  - button "تصفية" [ref=f2e779] [cursor=pointer]
+                  - button "Clear all filters" [ref=f2e784] [cursor=pointer]
+                - button "إضافة مجموعة" [ref=f2e789] [cursor=pointer]
+                - generic [ref=f2e794]:
+                  - button "تنازلي" [ref=f2e795] [cursor=pointer]
+                  - button "آخر تحديث يوم" [ref=f2e799] [cursor=pointer]
+            - generic [ref=f2e800]:
+              - generic [ref=f2e803]:
+                - generic [ref=f2e805]:
+                  - generic [ref=f2e806]:
+                    - checkbox [ref=f2e809]
+                    - generic "المعرف ID" [ref=f2e814]:
+                      - text: المعرف ID
+                      - generic [ref=f2e816] [cursor=pointer]
+                    - generic "الاسم" [ref=f2e821]:
+                      - text: الاسم
+                      - generic [ref=f2e823] [cursor=pointer]
+                    - generic "العميل" [ref=f2e828]:
+                      - text: العميل
+                      - generic [ref=f2e830] [cursor=pointer]
+                    - generic "شركة" [ref=f2e835]:
+                      - text: شركة
+                      - generic [ref=f2e837] [cursor=pointer]
+                    - generic "تاريخ الترحيل" [ref=f2e842]:
+                      - text: تاريخ الترحيل
+                      - generic [ref=f2e844] [cursor=pointer]
+                    - generic "المجموع الإجمالي" [ref=f2e849]:
+                      - text: المجموع الإجمالي
+                      - generic [ref=f2e851] [cursor=pointer]
+                    - generic "الحالة" [ref=f2e856]:
+                      - text: الحالة
+                      - generic [ref=f2e858] [cursor=pointer]
+                    - generic "العملة" [ref=f2e863]:
+                      - text: العملة
+                      - generic [ref=f2e865] [cursor=pointer]
+                  - generic [ref=f2e869]:
+                    - textbox [disabled] [ref=f2e872]
+                    - textbox "Filter based on Index" [ref=f2e875]
+                    - textbox "Filter based on المعرف ID" [ref=f2e878]
+                    - textbox "Filter based on الاسم" [ref=f2e881]
+                    - textbox "Filter based on العميل" [ref=f2e884]
+                    - textbox "Filter based on شركة" [ref=f2e887]
+                    - textbox "Filter based on تاريخ الترحيل" [ref=f2e890]
+                    - textbox "Filter based on المجموع الإجمالي" [ref=f2e893]
+                    - textbox "Filter based on الحالة" [ref=f2e896]
+                    - textbox "Filter based on العملة" [ref=f2e899]
+                - generic [ref=f2e900]:
+                  - row [ref=f2e901]
+                  - generic [ref=f2e902]:
+                    - checkbox [ref=f2e905]
+                    - generic "1" [ref=f2e907]
+                    - generic "ACC-SINV-2026-00008" [ref=f2e909]:
+                      - link "ACC-SINV-2026-00008" [ref=f2e910] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00008
+                    - generic "عميل نقدي" [ref=f2e912]
+                    - generic "عميل نقدي" [ref=f2e914]:
+                      - link "عميل نقدي" [ref=f2e915] [cursor=pointer]:
+                        - /url: /app/customer/CUST-2025-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e917]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e918] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "19-08-2026" [ref=f2e920]
+                    - generic "ر.س 5,175.00" [ref=f2e922]
+                    - generic "مسودة" [ref=f2e925]
+                    - generic "ريال سعودي" [ref=f2e927]:
+                      - link "ريال سعودي" [ref=f2e928] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e929]:
+                    - checkbox [ref=f2e932]
+                    - generic "2" [ref=f2e934]
+                    - generic "ACC-SINV-2026-00007" [ref=f2e936]:
+                      - link "ACC-SINV-2026-00007" [ref=f2e937] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00007
+                    - generic "القنصلية السورية بجدة" [ref=f2e939]
+                    - generic "القنصلية السورية بجدة" [ref=f2e941]:
+                      - link "القنصلية السورية بجدة" [ref=f2e942] [cursor=pointer]:
+                        - /url: /app/customer/CUST-26-00002
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e944]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e945] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "15-06-2026" [ref=f2e947]
+                    - generic "ر.س 172.50" [ref=f2e949]
+                    - generic "مدفوعة" [ref=f2e952]
+                    - generic "ريال سعودي" [ref=f2e954]:
+                      - link "ريال سعودي" [ref=f2e955] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e956]:
+                    - checkbox [ref=f2e959]
+                    - generic "3" [ref=f2e961]
+                    - generic "ACC-SINV-2026-00006" [ref=f2e963]:
+                      - link "ACC-SINV-2026-00006" [ref=f2e964] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00006
+                    - generic "عبدالله" [ref=f2e966]
+                    - generic "عبدالله" [ref=f2e968]:
+                      - link "عبدالله" [ref=f2e969] [cursor=pointer]:
+                        - /url: /app/customer/CUST-26-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e971]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e972] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "07-06-2026" [ref=f2e974]
+                    - generic "ر.س 115.00" [ref=f2e976]
+                    - generic "آجلة" [ref=f2e979]
+                    - generic "ريال سعودي" [ref=f2e981]:
+                      - link "ريال سعودي" [ref=f2e982] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e983]:
+                    - checkbox [ref=f2e986]
+                    - generic "4" [ref=f2e988]
+                    - generic "ACC-SINV-2026-00005" [ref=f2e990]:
+                      - link "ACC-SINV-2026-00005" [ref=f2e991] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00005
+                    - generic "عبدالله" [ref=f2e993]
+                    - generic "عبدالله" [ref=f2e995]:
+                      - link "عبدالله" [ref=f2e996] [cursor=pointer]:
+                        - /url: /app/customer/CUST-26-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e998]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e999] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "04-06-2026" [ref=f2e1001]
+                    - generic "ر.س 74,635.00" [ref=f2e1003]
+                    - generic "مسودة" [ref=f2e1006]
+                    - generic "ريال سعودي" [ref=f2e1008]:
+                      - link "ريال سعودي" [ref=f2e1009] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e1010]:
+                    - checkbox [ref=f2e1013]
+                    - generic "5" [ref=f2e1015]
+                    - generic "ACC-SINV-2026-00003" [ref=f2e1017]:
+                      - link "ACC-SINV-2026-00003" [ref=f2e1018] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00003
+                    - generic "عميل نقدي" [ref=f2e1020]
+                    - generic "عميل نقدي" [ref=f2e1022]:
+                      - link "عميل نقدي" [ref=f2e1023] [cursor=pointer]:
+                        - /url: /app/customer/CUST-2025-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e1025]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e1026] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "10-05-2026" [ref=f2e1028]
+                    - generic "ر.س 115.00" [ref=f2e1030]
+                    - generic "تم الالغاء" [ref=f2e1033]
+                    - generic "ريال سعودي" [ref=f2e1035]:
+                      - link "ريال سعودي" [ref=f2e1036] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e1037]:
+                    - checkbox [ref=f2e1040]
+                    - generic "6" [ref=f2e1042]
+                    - generic "ACC-SINV-2026-00004" [ref=f2e1044]:
+                      - link "ACC-SINV-2026-00004" [ref=f2e1045] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00004
+                    - generic "عميل نقدي" [ref=f2e1047]
+                    - generic "عميل نقدي" [ref=f2e1049]:
+                      - link "عميل نقدي" [ref=f2e1050] [cursor=pointer]:
+                        - /url: /app/customer/CUST-2025-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e1052]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e1053] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "16-05-2026" [ref=f2e1055]
+                    - generic "ر.س 1,725.00" [ref=f2e1057]
+                    - generic "آجلة" [ref=f2e1060]
+                    - generic "ريال سعودي" [ref=f2e1062]:
+                      - link "ريال سعودي" [ref=f2e1063] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e1064]:
+                    - checkbox [ref=f2e1067]
+                    - generic "7" [ref=f2e1069]
+                    - generic "ACC-SINV-RET-2026-00001" [ref=f2e1071]:
+                      - link "ACC-SINV-RET-2026-00001" [ref=f2e1072] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-RET-2026-00001
+                    - generic "عميل نقدي" [ref=f2e1074]
+                    - generic "عميل نقدي" [ref=f2e1076]:
+                      - link "عميل نقدي" [ref=f2e1077] [cursor=pointer]:
+                        - /url: /app/customer/CUST-2025-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e1079]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e1080] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "05-05-2026" [ref=f2e1082]
+                    - generic "ر.س -5.75" [ref=f2e1084]
+                    - generic "مرتجعة" [ref=f2e1087]
+                    - generic "ريال سعودي" [ref=f2e1089]:
+                      - link "ريال سعودي" [ref=f2e1090] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                  - generic [ref=f2e1091]:
+                    - checkbox [ref=f2e1094]
+                    - generic "8" [ref=f2e1096]
+                    - generic "ACC-SINV-2026-00001" [ref=f2e1098]:
+                      - link "ACC-SINV-2026-00001" [ref=f2e1099] [cursor=pointer]:
+                        - /url: /app/sales-invoice/ACC-SINV-2026-00001
+                    - generic "عميل نقدي" [ref=f2e1101]
+                    - generic "عميل نقدي" [ref=f2e1103]:
+                      - link "عميل نقدي" [ref=f2e1104] [cursor=pointer]:
+                        - /url: /app/customer/CUST-2025-00001
+                    - generic "الرؤية الذكية المبتكرة" [ref=f2e1106]:
+                      - link "الرؤية الذكية المبتكرة" [ref=f2e1107] [cursor=pointer]:
+                        - /url: /app/company/%D8%A7%D9%84%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A9
+                    - generic "29-04-2026" [ref=f2e1109]
+                    - generic "ر.س 5.75" [ref=f2e1111]
+                    - generic "آجلة" [ref=f2e1114]
+                    - generic "ريال سعودي" [ref=f2e1116]:
+                      - link "ريال سعودي" [ref=f2e1117] [cursor=pointer]:
+                        - /url: /app/currency/SAR
+                - textbox [ref=f2e1118]
+              - generic [ref=f2e1119]:
+                - generic [ref=f2e1121]:
+                  - button "20" [ref=f2e1122] [cursor=pointer]
+                  - button "100" [ref=f2e1123] [cursor=pointer]
+                  - button "500" [ref=f2e1124] [cursor=pointer]
+                  - button "2500" [ref=f2e1125] [cursor=pointer]
+                - generic [ref=f2e1126]: للمقارنة ، استخدم> 5 ، <10 أو = 324. للنطاقات ، استخدم 5:10 (للقيم بين 5 و 10).
+                - generic [ref=f2e1127]: 8 من 8
+      - contentinfo
+  - dialog [active] [ref=f2e641]:
+    - generic [ref=f2e642]:
+      - generic [ref=f2e643]:
+        - heading "غير مسموح به" [level=4] [ref=f2e646]
+        - button [ref=f2e648] [cursor=pointer]
+      - generic [ref=f2e653]:
+        - text: لا يملك الموظف
+        - strong [ref=f2e1129]: admin@mubtkir.com
+        - text: حق الوصول إلى النموذج عبر صلاحيات الدور الوظيفي للمستند
+        - strong [ref=f2e1130]: حقول إضافية لفاتورة المبيعات
+        - separator [ref=f2e1131]
+        - text: لا يوجد صلاحية لـ حقول إضافية لفاتورة المبيعات

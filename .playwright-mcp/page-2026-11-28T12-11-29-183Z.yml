@@ -1,0 +1,106 @@
+- generic [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - generic [ref=f2e6]:
+        - link "الرؤية الذكية المبتكرة" [ref=f2e7] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f2e9] [cursor=pointer]:
+          - /url: ""
+      - region "scrollable content" [ref=f2e16]:
+        - list [ref=f2e18]:
+          - listitem [ref=f2e19]: Public
+          - listitem [ref=f2e20]:
+            - link "الصفحة الرئيسية" [ref=f2e21] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e29]:
+            - link "المشتريات" [ref=f2e30] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e37]:
+            - link "المبيعات" [ref=f2e38] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e44]:
+            - link "المخزون" [ref=f2e45] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e52]:
+            - link "الحسابات" [ref=f2e53] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e62]:
+              - listitem [ref=f2e63]:
+                - link "المدفوعات" [ref=f2e65] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e70]:
+                - link "المقبوضات" [ref=f2e72] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e77]:
+                - link "التقارير المالية" [ref=f2e79] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f2e85]:
+            - link "الأصول" [ref=f2e86] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e92]:
+            - link "المستخدمين" [ref=f2e93] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e101]:
+            - link "التصنيع" [ref=f2e102] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e118]:
+              - listitem [ref=f2e119]:
+                - link "جودة" [ref=f2e121] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f2e127]:
+            - link "مشاريع" [ref=f2e128] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e133]:
+            - link "علاقات العملاء" [ref=f2e134] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e140]:
+            - link "الدعم" [ref=f2e141] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e146]:
+            - link "الموقع" [ref=f2e147] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e153]:
+            - link "أدوات" [ref=f2e154] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e159]:
+            - link "إعدادات البرنامج" [ref=f2e160] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e166]:
+              - listitem [ref=f2e167]:
+                - link "ZATCA" [ref=f2e169] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e175]:
+                - link "تكامل نظام Mubtkir ERP" [ref=f2e177] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e182]:
+                - link "الاندماج" [ref=f2e184] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e189]:
+                - link "بناء برمجيات" [ref=f2e191] [cursor=pointer]:
+                  - /url: javascript:;
+    - generic [ref=f2e198]:
+      - navigation "breadcrumb":
+        - list
+      - generic [ref=f2e200] [cursor=pointer]:
+        - generic [ref=f2e204]: بحث سريع...
+        - generic [ref=f2e205]: Ctrl / ⌘ + G
+      - generic [ref=f2e206]:
+        - generic [ref=f2e207]:
+          - link [ref=f2e208] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f2e214] [cursor=pointer]:
+            - /url: javascript:;
+          - link "اعدادات الثيم" [ref=f2e218] [cursor=pointer]:
+            - /url: /app/theme-settings
+        - link "Switch Company" [ref=f2e223] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f2e229] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f2e235] [cursor=pointer]:
+          - /url: javascript:;
+        - button "a" [ref=f2e240] [cursor=pointer]:
+          - generic "admin" [ref=f2e241]:
+            - generic "admin" [ref=f2e242]: a
+  - generic [ref=f2e243]:
+    - generic:
+      - contentinfo

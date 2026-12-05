@@ -174,7 +174,7 @@
           "🛡️",
           [
             "Role Permissions Manager",
-            "User Permissions",
+            "User Permission",
             "Role Permission for Page and Report",
             "Permitted Documents For User",
             "Document Share Report"
@@ -210,7 +210,7 @@
     // المربع ٣: الصلاحيات
     "Permissions": "الصلاحيات والأذونات",
     "Role Permissions Manager": "مدير صلاحيات الأدوار",
-    "User Permissions": "صلاحيات المستخدم على البيانات",
+    "User Permission": "صلاحيات المستخدم على المستندات",
     "Role Permission for Page and Report": "صلاحيات الصفحات والتقارير للأدوار",
     "Permitted Documents For User": "المستندات المصرح بها للمستخدم",
     "Document Share Report": "تقرير مشاركة المستندات",
@@ -367,23 +367,23 @@
       ]
     },
 
-    "User Permissions": {
+    "User Permission": {
       icon: "🔒",
-      summaryAr: "تقييد وصول المستخدم إلى سجلات محددة فقط (مثل: فرع معين، شركة محددة، أو عملاء منطقة معينة) دون غيرها.",
-      summaryEn: "Row-level data security restricting a user to specific records (e.g., Company, Branch, or Territory).",
+      summaryAr: "تقييد وصول المستخدم إلى سجلات محددة فقط (مثل: فرع معين، شركة محددة، مستودع، أو عملاء محددين) دون غيرها.",
+      summaryEn: "Row-level data security restricting a user to specific records (e.g., Company, Branch, Warehouse, or Territory).",
       stepsAr: [
-        "اضغط «صلاحية مستخدم جديدة»",
-        "اختر المستخدم المراد تقييد صلاحياته",
-        "حدد نوع المستند المسموح به والقيمة المحددة (مثل: الشركة = فرع الرياض)",
-        "حدد ما إذا كان القيد يطبق على كافة الشاشات المرتبطة",
-        "اضغط «حفظ»"
+        "افتح قائمة «صلاحيات المستخدم على المستندات» واضغط «إضافة صلاحية مستخدم»",
+        "اختر المستخدم المراد تقييد وصوله في حقل «المستخدم» (User)",
+        "في حقل «السماح» (Allow) اختر نوع المستند (مثل: الشركة أو الفرع أو المستودع)",
+        "في حقل «للقيمة» (For Value) حدد السجل المسموح للمستخدم بالوصول إليه",
+        "فعّل «تطبيق على جميع أنواع المستندات» أو حدد مستندات معينة، ثم اضغط «حفظ»"
       ],
       stepsEn: [
-        "Click «New User Permission»",
-        "Select user to restrict",
-        "Select allow DocType and specific allowed value (e.g. Branch = Riyadh)",
-        "Specify if restriction cascades across linked DocTypes",
-        "Click «Save»"
+        "Open «User Permission» list and click «Add User Permission»",
+        "Select the target user to restrict",
+        "Choose the DocType in «Allow» (e.g. Company, Branch, or Warehouse)",
+        "Select the specific allowed record in «For Value»",
+        "Enable «Apply To All Document Types» or choose a specific DocType, then click «Save»"
       ]
     },
 
@@ -718,7 +718,7 @@
       frappe.set_route("permission-manager");
       return;
     }
-    if (name === "User Permissions") {
+    if (name === "User Permission") {
       frappe.set_route("List", "User Permission");
       return;
     }

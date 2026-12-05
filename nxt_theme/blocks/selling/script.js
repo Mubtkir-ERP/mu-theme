@@ -186,7 +186,8 @@
             "Item Price",
             "Price List",
             "Item Group",
-            "Product Bundle"
+            "Product Bundle",
+            "Item Attribute"
           ]
         ],
 
@@ -209,7 +210,8 @@
             "Terms and Conditions Template",
             "Sales Taxes and Charges Template",
             "Pricing Rule",
-            "Shipping Rule"
+            "Shipping Rule",
+            "Item Variant Settings"
           ]
         ]
       ]
@@ -296,9 +298,11 @@
     "Price List": "قائمة الأسعار",
     "Item Group": "مجموعة المنتجات",
     "Product Bundle": "حزمة المنتجات",
+    "Item Attribute": "مواصفات المنتجات",
     "Promotional Scheme": "خطة العروض الترويجية",
     "Pricing Rule": "قاعدة التسعير",
     "Shipping Rule": "قاعدة الشحن",
+    "Item Variant Settings": "إعدادات متغيرات المنتج",
     "Coupon Code": "كود الخصم",
 
     // المربع ٤: الإعدادات
@@ -373,7 +377,8 @@
   ]);
 
   const singleDocs = new Set([
-    "Selling Settings"
+    "Selling Settings",
+    "Item Variant Settings"
   ]);
 
   /* ─────────────────────────────────────────
@@ -855,6 +860,42 @@
       stepsEn: [
         "Click «New Campaign»",
         "Enter campaign title, duration, and marketing budget",
+        "Click «Save»"
+      ]
+    },
+
+    "Item Attribute": {
+      icon: "🎨",
+      summaryAr: "تعريف سمات ومواصفات المنتجات (مثل: اللون، المقاس، الموديل، الحجم) وقيم كل سمة لإنشاء المتغيرات.",
+      summaryEn: "Define item variant attributes (Color, Size, Dimensions) and allowable option values.",
+      stepsAr: [
+        "اضغط «سمة منتج جديدة»",
+        "أدخل اسم السمة أو المواصفة (مثل: المقاس أو اللون)",
+        "أضف جدول القيم المتاحة (S, M, L, XL أو أحمر، أزرق)",
+        "اضغط «حفظ»"
+      ],
+      stepsEn: [
+        "Click «New Item Attribute»",
+        "Enter attribute name (e.g. Size, Color)",
+        "Add option values table (S, M, L, XL or Red, Blue)",
+        "Click «Save»"
+      ]
+    },
+
+    "Item Variant Settings": {
+      icon: "⚙️",
+      summaryAr: "إعداد قواعد وخصائص متغيرات المنتجات التلقائية لإنشاء المنتجات الفرعية بناءً على المواصفات والسمات والتحكم في تسميتها ونسخ بياناتها.",
+      summaryEn: "Configure automatic item variant generation rules based on attributes and control naming and field copying.",
+      stepsAr: [
+        "تحديد طريقة تسمية المتغيرات (رمز المنتج أو السمة أو كود خاص)",
+        "ضبط نسخ الصور والأسعار والموردين الافتراضيين من المنتج الأب",
+        "تحديد الحقول والسمات المعتمدة لتوليد المتغيرات تلقائياً",
+        "اضغط «حفظ»"
+      ],
+      stepsEn: [
+        "Select variant naming convention (Item Code, Attribute Value)",
+        "Configure auto-copying of fields, images, and prices from template item",
+        "Define mandatory attributes for variant generation",
         "Click «Save»"
       ]
     }

@@ -1,0 +1,254 @@
+- generic [ref=f1e3]:
+  - generic [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - generic [ref=f1e6]:
+        - link "الرؤية الذكية المبتكرة" [ref=f1e7] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f1e9] [cursor=pointer]:
+          - /url: ""
+      - region "scrollable content" [ref=f1e16]:
+        - list [ref=f1e18]:
+          - listitem [ref=f1e19]: ... Public
+          - listitem [ref=f1e20]:
+            - link "الصفحة الرئيسية" [ref=f1e21] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e28]:
+            - link "المشتريات" [ref=f1e29] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e35]:
+            - link "المبيعات" [ref=f1e36] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e41]:
+            - link "المخزون" [ref=f1e42] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e48]:
+            - link "الحسابات" [ref=f1e49] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f1e56]:
+              - listitem [ref=f1e57]:
+                - link "المدفوعات" [ref=f1e59] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f1e63]:
+                - link "المقبوضات" [ref=f1e65] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f1e69]:
+                - link "التقارير المالية" [ref=f1e71] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f1e76]:
+            - link "الأصول" [ref=f1e77] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e82]:
+            - link "المستخدمين" [ref=f1e83] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e90]:
+            - link "التصنيع" [ref=f1e91] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f1e105]:
+              - listitem [ref=f1e106]:
+                - link "جودة" [ref=f1e108] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f1e113]:
+            - link "مشاريع" [ref=f1e114] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e118]:
+            - link "علاقات العملاء" [ref=f1e119] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e124]:
+            - link "الدعم" [ref=f1e125] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e129]:
+            - link "الموقع" [ref=f1e130] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e135]:
+            - link "أدوات" [ref=f1e136] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f1e140]:
+            - link "إعدادات البرنامج" [ref=f1e141] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f1e145]:
+              - listitem [ref=f1e146]:
+                - link "ZATCA" [ref=f1e148] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f1e153]:
+                - link "تكامل نظام Mubtkir ERP" [ref=f1e155] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f1e159]:
+                - link "الاندماج" [ref=f1e161] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f1e165]:
+                - link "بناء برمجيات" [ref=f1e167] [cursor=pointer]:
+                  - /url: javascript:;
+    - generic [ref=f1e173]:
+      - navigation "breadcrumb" [ref=f1e207]:
+        - list [ref=f1e208]:
+          - listitem [ref=f1e209]:
+            - link "اعدادات الثيم":
+              - /url: /app/theme-settings/Theme%20Settings
+      - generic [ref=f1e175] [cursor=pointer]:
+        - generic [ref=f1e179]: بحث سريع...
+        - generic [ref=f1e180]: Ctrl / ⌘ + G
+      - generic [ref=f1e181]:
+        - generic [ref=f1e182]:
+          - link [ref=f1e183] [cursor=pointer]:
+            - /url: javascript:;
+          - link "اعدادات الثيم" [ref=f1e187] [cursor=pointer]:
+            - /url: /app/theme-settings
+        - link [ref=f1e192] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f1e198] [cursor=pointer]:
+          - /url: javascript:;
+        - button "a" [ref=f1e203] [cursor=pointer]:
+          - generic "admin" [ref=f1e204]:
+            - generic "admin" [ref=f1e205]: a
+  - generic [ref=f1e210]:
+    - generic [ref=f1e212]:
+      - generic [ref=f1e215]:
+        - generic [ref=f1e216]:
+          - button "تبديل الشريط الجانبي" [ref=f1e217] [cursor=pointer]
+          - heading "اعدادات الثيم" [level=3] [ref=f1e223] [cursor=pointer]
+        - generic [ref=f1e225]:
+          - button "القائمة" [ref=f1e227] [cursor=pointer]
+          - button "حفظ" [ref=f1e231] [cursor=pointer]
+      - generic [ref=f1e235]:
+        - generic [ref=f1e237]:
+          - list [ref=f1e238]:
+            - listitem [ref=f1e239]:
+              - generic [ref=f1e240]:
+                - generic [ref=f1e241]: كلف إلى
+                - button [ref=f1e244] [cursor=pointer]
+          - list [ref=f1e247]:
+            - listitem [ref=f1e248]:
+              - generic [ref=f1e249]:
+                - generic [ref=f1e250]: المرفقات
+                - button [ref=f1e253] [cursor=pointer]
+          - list [ref=f1e256]:
+            - listitem [ref=f1e257]:
+              - generic [ref=f1e258]:
+                - generic [ref=f1e259]: مشاركة
+                - button [ref=f1e262] [cursor=pointer]
+          - list [ref=f1e265]:
+            - generic:
+              - listitem
+            - listitem [ref=f1e266]
+          - list [ref=f1e267]:
+            - listitem [ref=f1e268]:
+              - generic [ref=f1e269]:
+                - generic [ref=f1e271]:
+                  - img [ref=f1e272]:
+                    - generic [ref=f1e273] [cursor=pointer]
+                  - generic [ref=f1e274]: "0"
+                - generic [ref=f1e275]: ·
+                - generic [ref=f1e276] [cursor=pointer]: "0"
+              - generic [ref=f1e280] [cursor=pointer]: يتبع
+          - separator [ref=f1e281]
+          - list [ref=f1e282]:
+            - listitem
+            - listitem [ref=f1e283]:
+              - link "Administrator" [ref=f1e284] [cursor=pointer]:
+                - /url: /app/user/Administrator
+              - text: آخر تعديل لهذا · قبل 13 دقائق
+            - listitem [ref=f1e285]:
+              - link "Administrator" [ref=f1e286] [cursor=pointer]:
+                - /url: /app/user/Administrator
+              - text: أنشأ هذا المستند ·
+        - generic [ref=f1e287]:
+          - generic [ref=f1e292]:
+            - generic [ref=f1e293]:
+              - generic [ref=f1e294]: Branding
+              - generic [ref=f1e295]:
+                - generic [ref=f1e297]:
+                  - generic [ref=f1e298]:
+                    - generic [ref=f1e299]:
+                      - generic [ref=f1e300]: Title
+                      - generic [ref=f1e302]:
+                        - textbox [ref=f1e304]: الرؤية الذكية المبتكرة
+                        - paragraph
+                    - generic: عنوان
+                  - generic [ref=f1e305]:
+                    - generic [ref=f1e306]:
+                      - generic [ref=f1e307]: Skin
+                      - generic [ref=f1e309]:
+                        - combobox [ref=f1e311]:
+                          - option "عصري أنيق (Razor)" [selected]
+                          - option "كلاسيكي فاتح (Echo)"
+                          - option "تدرج فخم (Exort)"
+                          - option "رمادي هادئ (Viper)"
+                          - option "شريط مدمج (Shuriken)"
+                        - paragraph
+                    - generic: skin
+                  - generic [ref=f1e312]:
+                    - generic [ref=f1e313]:
+                      - generic [ref=f1e314]: حجم الخط
+                      - generic [ref=f1e316]:
+                        - combobox [ref=f1e318]:
+                          - option "الافتراضي (14px)"
+                          - option "متوسط (15px)"
+                          - option "كبير (16px)"
+                          - option "كبير جداً (17px)"
+                        - paragraph
+                    - generic: font_size
+                  - generic [ref=f1e319]:
+                    - generic [ref=f1e320]:
+                      - generic [ref=f1e321]:
+                        - checkbox "تعطيل أيقونة توسيع الصفحة" [checked] [ref=f1e323]
+                        - generic [ref=f1e324]: تعطيل أيقونة توسيع الصفحة
+                      - paragraph
+                    - generic: disable_fullscreen_icon
+                  - generic [ref=f1e325]:
+                    - generic [ref=f1e326]:
+                      - generic [ref=f1e327]:
+                        - checkbox "تعطيل أيقونة اختيار الشركات" [checked] [ref=f1e329]
+                        - generic [ref=f1e330]: تعطيل أيقونة اختيار الشركات
+                      - paragraph
+                    - generic: disable_company_switcher_icon
+                - generic [ref=f1e332]:
+                  - generic [ref=f1e333]:
+                    - generic [ref=f1e334]:
+                      - generic [ref=f1e335]: لون أصلي
+                      - generic [ref=f1e337]:
+                        - generic [ref=f1e338]:
+                          - textbox "اختيار اللون" [ref=f1e339]
+                          - generic [ref=f1e340] [cursor=pointer]
+                        - paragraph
+                    - generic: primary_color
+                  - generic [ref=f1e341]:
+                    - generic [ref=f1e342]:
+                      - generic [ref=f1e343]: اللون الثانوي
+                      - generic [ref=f1e345]:
+                        - generic [ref=f1e346]:
+                          - textbox "اختيار اللون" [ref=f1e347]
+                          - generic [ref=f1e348] [cursor=pointer]
+                        - paragraph
+                    - generic: secondary_color
+            - text: "* *"
+          - generic [ref=f1e350]:
+            - generic [ref=f1e351]:
+              - generic [ref=f1e353]:
+                - generic [ref=f1e354]: تعليقات
+                - generic [ref=f1e355]:
+                  - generic "admin" [ref=f1e356]:
+                    - generic "admin" [ref=f1e357]: a
+                  - generic [ref=f1e358]:
+                    - generic: تعليق
+                    - generic [ref=f1e359]:
+                      - generic [ref=f1e360]:
+                        - text: اكتب الرد / التعليق
+                        - paragraph [ref=f1e361]
+                      - text: ×
+              - generic [ref=f1e362]:
+                - generic [ref=f1e363]:
+                  - heading "نشاط" [level=4] [ref=f1e364]
+                  - button "بريد إلكتروني جديد" [ref=f1e368] [cursor=pointer]
+                - generic [ref=f1e371]:
+                  - generic [ref=f1e374]:
+                    - link "Administrator" [ref=f1e375] [cursor=pointer]:
+                      - /url: /app/user/Administrator
+                    - text: أنشأ هذا المستند
+                    - generic [ref=f1e376]: ·
+                  - generic [ref=f1e379]:
+                    - link "Administrator" [ref=f1e380] [cursor=pointer]:
+                      - /url: /app/user/Administrator
+                    - text: آخر تعديل لهذا
+                    - generic [ref=f1e381]: · قبل 13 دقائق
+            - button [ref=f1e382] [cursor=pointer]
+    - contentinfo

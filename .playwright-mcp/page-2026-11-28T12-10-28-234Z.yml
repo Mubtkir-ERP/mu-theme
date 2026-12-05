@@ -1,0 +1,123 @@
+- main [ref=e4]:
+  - generic [ref=e6]:
+    - complementary [ref=e7]:
+      - generic [ref=e8]:
+        - button "🌙" [ref=e9] [cursor=pointer]
+        - button "English" [ref=e10] [cursor=pointer]
+      - generic [ref=e11]:
+        - generic [ref=e12]:
+          - img "MUBTKIR ERP" [ref=e13]
+          - strong [ref=e14]: MUBTKIR ERP
+        - heading "مرحباً بك مجدداً 👋" [level=2] [ref=e15]:
+          - generic [ref=e16]: مرحباً بك مجدداً
+          - generic [ref=e17]: 👋
+        - paragraph [ref=e18]: سجل الدخول للوصول إلى حسابك ومتابعة أعمالك
+        - generic [ref=e19]:
+          - generic [ref=e20]: رقم الجوال / اسم المستخدم
+          - generic [ref=e21]:
+            - generic [ref=e22]: 👤
+            - textbox "رقم الجوال / اسم المستخدم" [ref=e23]:
+              - /placeholder: أدخل رقم الجوال أو اسم المستخدم
+          - generic [ref=e24]: كلمة المرور
+          - generic [ref=e25]:
+            - generic [ref=e26]: 🔒
+            - textbox "كلمة المرور" [ref=e27]:
+              - /placeholder: أدخل كلمة المرور
+            - button "👁" [ref=e28] [cursor=pointer]
+          - generic [ref=e29]:
+            - generic [ref=e30] [cursor=pointer]:
+              - checkbox "تذكرني" [ref=e31]
+              - generic [ref=e32]: تذكرني
+            - link "نسيت كلمة المرور؟" [ref=e33] [cursor=pointer]:
+              - /url: /mubtkir_forgot
+          - button "تسجيل الدخول 🔐" [ref=e34] [cursor=pointer]:
+            - generic [ref=e35]: تسجيل الدخول
+            - generic [ref=e36]: 🔐
+      - generic [ref=e37]:
+        - heading "تواصل معنا" [level=3] [ref=e38]
+        - generic [ref=e39]:
+          - link "📞 +966126810486" [ref=e40] [cursor=pointer]:
+            - /url: tel:+966126810486
+            - generic [ref=e41]: 📞
+            - generic [ref=e42]: "+966126810486"
+          - link "✉️ sales@mubtkir.com" [ref=e43] [cursor=pointer]:
+            - /url: mailto:sales@mubtkir.com
+            - generic [ref=e44]: ✉️
+            - generic [ref=e45]: sales@mubtkir.com
+        - generic [ref=e46]:
+          - link "TikTok" [ref=e47] [cursor=pointer]:
+            - /url: https://tiktok.com/@mubtkir
+          - link "YouTube" [ref=e52] [cursor=pointer]:
+            - /url: https://youtube.com/@mubtkir
+          - link "LinkedIn" [ref=e56] [cursor=pointer]:
+            - /url: https://linkedin.com/company/mubtkir
+          - link "X" [ref=e59] [cursor=pointer]:
+            - /url: https://x.com/mubtkir
+          - link "Instagram" [ref=e62] [cursor=pointer]:
+            - /url: https://instagram.com/mubtkir
+        - link "www.mubtkir.com" [ref=e67] [cursor=pointer]:
+          - /url: https://www.mubtkir.com
+    - generic [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - generic [ref=e71]: نظام متكامل لإدارة أعمالك
+          - heading "حلول ذكية لإدارة أعمالك بسهولة وكفاءة" [level=1] [ref=e72]:
+            - generic [ref=e73]: حلول
+            - generic [ref=e74]: ذكية
+            - generic [ref=e75]: لإدارة أعمالك
+            - generic [ref=e76]: بسهولة وكفاءة
+          - paragraph [ref=e77]: نساعدك على أتمتة عملياتك اليومية، وتحسين الأداء، واتخاذ قرارات أفضل باستخدام تقارير وتحليلات دقيقة.
+        - generic [ref=e79]:
+          - generic [ref=e80]: MUBTKIR ERP
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - generic [ref=e96]: المبيعات
+              - generic [ref=e97]: 60,540
+            - generic [ref=e98]:
+              - generic [ref=e99]: التكاليف
+              - generic [ref=e100]: 47,250
+            - generic [ref=e101]:
+              - generic [ref=e102]: الأرباح
+              - generic [ref=e103]: 13,290
+      - generic [ref=e111]:
+        - article [ref=e112]:
+          - generic [ref=e113]: 👥
+          - heading "إدارة العملاء" [level=3] [ref=e114]
+          - paragraph [ref=e115]: تنظيم بيانات العملاء وتحسين تجربة البيع وخدمة العملاء.
+        - article [ref=e116]:
+          - generic [ref=e117]: 📦
+          - heading "إدارة المخزون" [level=3] [ref=e118]
+          - paragraph [ref=e119]: تتبع المخزون والمستودعات والمشتريات بسهولة ووضوح.
+        - article [ref=e120]:
+          - generic [ref=e121]: 💳
+          - heading "الإدارة المالية" [level=3] [ref=e122]
+          - paragraph [ref=e123]: إدارة الحسابات والفواتير والمدفوعات بتقارير مالية واضحة.
+        - article [ref=e124]:
+          - generic [ref=e125]: 📊
+          - heading "التقارير والتحليلات" [level=3] [ref=e126]
+          - paragraph [ref=e127]: لوحات تحكم ومؤشرات فورية تساعدك على اتخاذ القرار.
+      - generic [ref=e128]:
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - generic [ref=e131]: 🤖
+            - generic [ref=e133]: AI
+            - generic [ref=e135]: دعم ذكي على مدار الساعة
+          - generic [ref=e137]:
+            - generic [ref=e138]: 🛡️
+            - generic [ref=e140]: 99.9%
+            - generic [ref=e142]: موثوقية النظام
+          - generic [ref=e144]:
+            - generic [ref=e145]: 👥
+            - generic [ref=e147]: 1,027+
+            - generic [ref=e149]: مستخدم وأكثر
+          - generic [ref=e151]:
+            - generic [ref=e152]: 💾
+            - generic [ref=e154]: "365"
+            - generic [ref=e156]: نسخ احتياطي يومي
+        - generic [ref=e157]:
+          - strong [ref=e160]: متوافق مع
+          - generic [ref=e162]:
+            - img "Saudi Business Center" [ref=e163]
+            - img "Fatoora" [ref=e165]
+            - img "ZATCA" [ref=e167]
+      - generic [ref=e168]: © 2026 MUBTKIR ERP

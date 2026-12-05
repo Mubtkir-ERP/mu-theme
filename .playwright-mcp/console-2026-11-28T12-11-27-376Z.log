@@ -1,0 +1,90 @@
+[    1468ms] [WARNING] <i data-lucide="setting" class="w-5 h-5 stroke-[1.6] flex-shrink-0"></i> icon name was not found in the provided icons object. @ https://demo2.sa.mubtkir.net/assets/nxt_theme/dist/js/nxt_theme.bundle.AP4CAB4Y.js:1
+[    1479ms] [LOG] language switcher loaded @ https://demo2.sa.mubtkir.net/assets/nxt_theme/dist/js/nxt_theme.bundle.AP4CAB4Y.js:34
+[    1516ms] [LOG] [MUBTKIR] Stock Entry Type Arabic patch loaded @ https://demo2.sa.mubtkir.net/assets/nxt_theme/js/stock_entry_type_arabic.js:116
+[    1546ms] [LOG] %cقد يسمح استخدام وحدة التحكم هذه للمهاجمين بانتحال هويتك وسرقة معلوماتك. لا تدخل أو تلصق رمزًا لا تفهمه. font-size: large @ https://demo2.sa.mubtkir.net/assets/frappe/dist/js/desk.bundle.KHKIUMVS.js:1522
+[    4989ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://demo2.sa.mubtkir.net/api/method/frappe.client.get_list:1
+[    4999ms] [ERROR] Traceback (most recent call last):
+  File "apps/frappe/frappe/app.py", line 157, in application
+    response = frappe.api.handle(request)
+  File "apps/frappe/frappe/api/__init__.py", line 52, in handle
+    data = endpoint(**arguments)
+  File "apps/frappe/frappe/api/v1.py", line 40, in handle_rpc_call
+    return frappe.handler.handle()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "apps/frappe/frappe/handler.py", line 56, in handle
+    data = execute_cmd(cmd)
+  File "apps/frappe/frappe/handler.py", line 89, in execute_cmd
+    return frappe.call(method, **frappe.form_dict)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/__init__.py", line 1773, in call
+    return fn(*args, **newargs)
+  File "apps/frappe/frappe/utils/typing_validations.py", line 32, in wrapper
+    return func(*args, **kwargs)
+  File "apps/frappe/frappe/client.py", line 68, in get_list
+    _list = frappe.get_list(**args)
+  File "apps/frappe/frappe/__init__.py", line 2041, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/model/db_query.py", line 351, in execute
+    self.check_read_permission(self.doctype, parent_doctype=parent_doctype)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/model/db_query.py", line 900, in check_read_permission
+    self._set_permission_map(doctype, parent_doctype)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/model/db_query.py", line 906, in _set_permission_map
+    frappe.has_permission(
+    ~~~~~~~~~~~~~~~~~~~~~^
+    	doctype,
+     ^^^^^^^^
+    ...<3 lines>...
+    	user=self.user,
+     ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "apps/frappe/frappe/__init__.py", line 1088, in has_permission
+    raise frappe.PermissionError
+frappe.exceptions.PermissionError
+ @ https://demo2.sa.mubtkir.net/assets/frappe/dist/js/desk.bundle.KHKIUMVS.js:467
+[   27671ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://demo2.sa.mubtkir.net/api/method/frappe.client.get_list:1
+[   27682ms] [ERROR] Traceback (most recent call last):
+  File "apps/frappe/frappe/app.py", line 157, in application
+    response = frappe.api.handle(request)
+  File "apps/frappe/frappe/api/__init__.py", line 52, in handle
+    data = endpoint(**arguments)
+  File "apps/frappe/frappe/api/v1.py", line 40, in handle_rpc_call
+    return frappe.handler.handle()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "apps/frappe/frappe/handler.py", line 56, in handle
+    data = execute_cmd(cmd)
+  File "apps/frappe/frappe/handler.py", line 89, in execute_cmd
+    return frappe.call(method, **frappe.form_dict)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/__init__.py", line 1773, in call
+    return fn(*args, **newargs)
+  File "apps/frappe/frappe/utils/typing_validations.py", line 32, in wrapper
+    return func(*args, **kwargs)
+  File "apps/frappe/frappe/client.py", line 68, in get_list
+    _list = frappe.get_list(**args)
+  File "apps/frappe/frappe/__init__.py", line 2041, in get_list
+    return frappe.model.db_query.DatabaseQuery(doctype).execute(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/model/db_query.py", line 351, in execute
+    self.check_read_permission(self.doctype, parent_doctype=parent_doctype)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/model/db_query.py", line 900, in check_read_permission
+    self._set_permission_map(doctype, parent_doctype)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/frappe/frappe/model/db_query.py", line 906, in _set_permission_map
+    frappe.has_permission(
+    ~~~~~~~~~~~~~~~~~~~~~^
+    	doctype,
+     ^^^^^^^^
+    ...<3 lines>...
+    	user=self.user,
+     ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "apps/frappe/frappe/__init__.py", line 1088, in has_permission
+    raise frappe.PermissionError
+frappe.exceptions.PermissionError
+ @ https://demo2.sa.mubtkir.net/assets/frappe/dist/js/desk.bundle.KHKIUMVS.js:467

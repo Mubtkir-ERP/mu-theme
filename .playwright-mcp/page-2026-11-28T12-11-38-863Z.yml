@@ -1,0 +1,322 @@
+- generic [ref=f2e3]:
+  - generic [ref=f2e4]:
+    - generic [ref=f2e5]:
+      - generic [ref=f2e6]:
+        - link "الرؤية الذكية المبتكرة" [ref=f2e7] [cursor=pointer]:
+          - /url: ""
+        - link [ref=f2e9] [cursor=pointer]:
+          - /url: ""
+      - region "scrollable content" [ref=f2e16]:
+        - list [ref=f2e18]:
+          - listitem [ref=f2e19]: ... Public
+          - listitem [ref=f2e20]:
+            - link "الصفحة الرئيسية" [ref=f2e21] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e29]:
+            - link "المشتريات" [ref=f2e30] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e37]:
+            - link "المبيعات" [ref=f2e38] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e44]:
+            - link "المخزون" [ref=f2e45] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e52]:
+            - link "الحسابات" [ref=f2e53] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e62]:
+              - listitem [ref=f2e63]:
+                - link "المدفوعات" [ref=f2e65] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e70]:
+                - link "المقبوضات" [ref=f2e72] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e77]:
+                - link "التقارير المالية" [ref=f2e79] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f2e85]:
+            - link "الأصول" [ref=f2e86] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e92]:
+            - link "المستخدمين" [ref=f2e93] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e101]:
+            - link "التصنيع" [ref=f2e102] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e118]:
+              - listitem [ref=f2e119]:
+                - link "جودة" [ref=f2e121] [cursor=pointer]:
+                  - /url: javascript:;
+          - listitem [ref=f2e127]:
+            - link "مشاريع" [ref=f2e128] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e133]:
+            - link "علاقات العملاء" [ref=f2e134] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e140]:
+            - link "الدعم" [ref=f2e141] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e146]:
+            - link "الموقع" [ref=f2e147] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e153]:
+            - link "أدوات" [ref=f2e154] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=f2e159]:
+            - link "إعدادات البرنامج" [ref=f2e160] [cursor=pointer]:
+              - /url: javascript:;
+            - list [ref=f2e166]:
+              - listitem [ref=f2e167]:
+                - link "ZATCA" [ref=f2e169] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e175]:
+                - link "تكامل نظام Mubtkir ERP" [ref=f2e177] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e182]:
+                - link "الاندماج" [ref=f2e184] [cursor=pointer]:
+                  - /url: javascript:;
+              - listitem [ref=f2e189]:
+                - link "بناء برمجيات" [ref=f2e191] [cursor=pointer]:
+                  - /url: javascript:;
+    - generic [ref=f2e198]:
+      - navigation "breadcrumb" [ref=f2e244]:
+        - list [ref=f2e245]:
+          - listitem [ref=f2e246]:
+            - link "الحسابات" [ref=f2e247] [cursor=pointer]:
+              - /url: /app/accounting
+          - listitem [ref=f2e248]:
+            - link "فاتورة مبيعات" [ref=f2e249] [cursor=pointer]:
+              - /url: /app/sales-invoice
+      - generic [ref=f2e200] [cursor=pointer]:
+        - generic [ref=f2e204]: بحث سريع...
+        - generic [ref=f2e205]: Ctrl / ⌘ + G
+      - generic [ref=f2e206]:
+        - generic [ref=f2e207]:
+          - link [ref=f2e208] [cursor=pointer]:
+            - /url: javascript:;
+          - link [ref=f2e214] [cursor=pointer]:
+            - /url: javascript:;
+          - link "اعدادات الثيم" [ref=f2e218] [cursor=pointer]:
+            - /url: /app/theme-settings
+        - link "Switch Company" [ref=f2e223] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f2e229] [cursor=pointer]:
+          - /url: javascript:;
+        - link [ref=f2e235] [cursor=pointer]:
+          - /url: javascript:;
+        - button "a" [ref=f2e240] [cursor=pointer]:
+          - generic "admin" [ref=f2e241]:
+            - generic "admin" [ref=f2e242]: a
+  - generic [ref=f2e250]:
+    - generic [ref=f2e252]:
+      - generic [ref=f2e255]:
+        - generic [ref=f2e256]:
+          - button "تبديل الشريط الجانبي" [ref=f2e257] [cursor=pointer]
+          - heading "فاتورة مبيعات" [level=3] [ref=f2e263] [cursor=pointer]
+        - generic [ref=f2e265]:
+          - button "طريقة العرض" [ref=f2e268] [cursor=pointer]
+          - generic [ref=f2e275]:
+            - button [ref=f2e277] [cursor=pointer]
+            - button "القائمة" [ref=f2e281] [cursor=pointer]
+            - button "إضافة فاتورة مبيعات" [ref=f2e285] [cursor=pointer]
+      - generic [ref=f2e292]:
+        - list [ref=f2e295]:
+          - generic [ref=f2e296]:
+            - listitem [ref=f2e297]: تصفية حسب
+            - generic [ref=f2e298]:
+              - generic [ref=f2e299]:
+                - listitem [ref=f2e300]:
+                  - link "كلف إلى" [ref=f2e301] [cursor=pointer]:
+                    - /url: "#"
+                - listitem [ref=f2e306]:
+                  - link "منشئه بواسطه" [ref=f2e307] [cursor=pointer]:
+                    - /url: "#"
+              - listitem [ref=f2e312]: تعديل التصفية
+          - generic [ref=f2e313]:
+            - listitem [ref=f2e314]: حفظ التصفية
+            - listitem [ref=f2e315]:
+              - listitem [ref=f2e316]:
+                - generic [ref=f2e317]:
+                  - generic [ref=f2e319]:
+                    - textbox "اسم الفلتر" [ref=f2e321]
+                    - paragraph
+                  - generic: undefined
+              - listitem
+        - generic [ref=f2e323]:
+          - generic [ref=f2e324]:
+            - generic [ref=f2e325]:
+              - generic [ref=f2e326]:
+                - textbox "المعرف ID" [ref=f2e327]
+                - generic: name
+              - generic [ref=f2e328]:
+                - textbox "الاسم" [ref=f2e329]
+                - generic: عنوان
+              - generic [ref=f2e330]:
+                - generic [ref=f2e332]:
+                  - combobox "العميل" [ref=f2e333]
+                  - status [ref=f2e334]: Begin typing for results.
+                - generic: customer
+              - generic [ref=f2e335]:
+                - generic [ref=f2e337]:
+                  - combobox "شركة" [ref=f2e338]
+                  - status [ref=f2e339]: Begin typing for results.
+                - generic: company
+              - generic [ref=f2e340]:
+                - combobox [ref=f2e341]:
+                  - option [selected]
+                  - option "مسودة"
+                  - option "مرتجعة"
+                  - option "إشعار دائن"
+                  - option "مسجلة"
+                  - option "مدفوعة"
+                  - option "مدفوعة جزئيا"
+                  - option "غير مدفوعة"
+                  - option "غير مدفوعة ومخصومة"
+                  - option "مدفوعة جزئيا ومخفضة"
+                  - option "المتأخرة و مخفضة"
+                  - option "آجلة"
+                  - option "تم الالغاء"
+                  - option "سند تحويل داخلي"
+                - generic: status
+                - generic: الحالة
+            - generic [ref=f2e342]:
+              - generic [ref=f2e344]:
+                - button "تصفية" [ref=f2e345] [cursor=pointer]
+                - button "Clear all filters" [ref=f2e350] [cursor=pointer]
+              - generic [ref=f2e355]:
+                - button "صعودًا" [ref=f2e356] [cursor=pointer]
+                - button "المجموع الإجمالي" [ref=f2e360] [cursor=pointer]
+          - generic [ref=f2e361]:
+            - generic [ref=f2e362]:
+              - banner [ref=f2e363]:
+                - generic [ref=f2e364]:
+                  - generic [ref=f2e365]:
+                    - checkbox "تحديد الكل" [ref=f2e366]
+                    - generic "انقر للفرز حسب Title" [ref=f2e367]: الاسم
+                  - generic [ref=f2e368]: الحالة
+                  - generic [ref=f2e369]: تاريخ الترحيل
+                  - generic [ref=f2e370]: المجموع الإجمالي
+                  - generic [ref=f2e371]: المعرف ID
+                - generic [ref=f2e372]:
+                  - generic [ref=f2e373]: 8 من 8
+                  - generic "أعجبني" [ref=f2e375]:
+                    - img [aria-hidden] [ref=f2e376]:
+                      - generic [ref=f2e377] [cursor=pointer]
+              - generic [ref=f2e387] [cursor=pointer]:
+                - generic [ref=f2e388]:
+                  - generic [ref=f2e389]:
+                    - checkbox [ref=f2e391]
+                    - link "عميل نقدي" [ref=f2e393]:
+                      - /url: /app/sales-invoice/ACC-SINV-RET-2026-00001
+                  - generic "تم تقديم المستند" [ref=f2e395]: مسجلة
+                  - 'generic "تاريخ الترحيل: 2026-05-05" [ref=f2e398]': 05-05-2026
+                  - 'generic "المجموع الإجمالي: -5.75" [ref=f2e400]': ر.س -5.75
+                  - 'generic "المعرف ID: ACC-SINV-RET-2026-00001" [ref=f2e404]': ACC-SINV-RET-2026-00001
+                - generic [ref=f2e406]:
+                  - generic [ref=f2e407]: 6 شهر
+                  - generic [ref=f2e408]: "0"
+                  - generic [ref=f2e411]: ·
+              - generic [ref=f2e418] [cursor=pointer]:
+                - generic [ref=f2e419]:
+                  - generic [ref=f2e420]:
+                    - checkbox [ref=f2e422]
+                    - link "عميل نقدي" [ref=f2e424]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00001
+                  - generic "تم تقديم المستند" [ref=f2e426]: مسجلة
+                  - 'generic "تاريخ الترحيل: 2026-04-29" [ref=f2e429]': 29-04-2026
+                  - 'generic "المجموع الإجمالي: 5.75" [ref=f2e431]': ر.س 5.75
+                  - 'generic "المعرف ID: ACC-SINV-2026-00001" [ref=f2e435]': ACC-SINV-2026-00001
+                - generic [ref=f2e437]:
+                  - generic [ref=f2e438]: 7 شهر
+                  - generic [ref=f2e439]: "0"
+                  - generic [ref=f2e442]: ·
+              - generic [ref=f2e449] [cursor=pointer]:
+                - generic [ref=f2e450]:
+                  - generic [ref=f2e451]:
+                    - checkbox [ref=f2e453]
+                    - link "عميل نقدي" [ref=f2e455]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00003
+                  - generic "تم إلغاء المستند" [ref=f2e457]: تم الالغاء
+                  - 'generic "تاريخ الترحيل: 2026-05-10" [ref=f2e460]': 10-05-2026
+                  - 'generic "المجموع الإجمالي: 115" [ref=f2e462]': ر.س 115.00
+                  - 'generic "المعرف ID: ACC-SINV-2026-00003" [ref=f2e466]': ACC-SINV-2026-00003
+                - generic [ref=f2e468]:
+                  - generic [ref=f2e469]: 6 شهر
+                  - generic [ref=f2e470]: "0"
+                  - generic [ref=f2e473]: ·
+              - generic [ref=f2e480] [cursor=pointer]:
+                - generic [ref=f2e481]:
+                  - generic [ref=f2e482]:
+                    - checkbox [ref=f2e484]
+                    - link "عبدالله" [ref=f2e486]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00006
+                  - generic "تم تقديم المستند" [ref=f2e488]: مسجلة
+                  - 'generic "تاريخ الترحيل: 2026-06-07" [ref=f2e491]': 07-06-2026
+                  - 'generic "المجموع الإجمالي: 115" [ref=f2e493]': ر.س 115.00
+                  - 'generic "المعرف ID: ACC-SINV-2026-00006" [ref=f2e497]': ACC-SINV-2026-00006
+                - generic [ref=f2e499]:
+                  - generic [ref=f2e500]: 5 شهر
+                  - generic [ref=f2e501]: "0"
+                  - generic [ref=f2e504]: ·
+              - generic [ref=f2e511] [cursor=pointer]:
+                - generic [ref=f2e512]:
+                  - generic [ref=f2e513]:
+                    - checkbox [ref=f2e515]
+                    - link "القنصلية السورية بجدة" [ref=f2e517]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00007
+                  - generic "تم تقديم المستند" [ref=f2e519]: مسجلة
+                  - 'generic "تاريخ الترحيل: 2026-06-15" [ref=f2e522]': 15-06-2026
+                  - 'generic "المجموع الإجمالي: 172.5" [ref=f2e524]': ر.س 172.50
+                  - 'generic "المعرف ID: ACC-SINV-2026-00007" [ref=f2e528]': ACC-SINV-2026-00007
+                - generic [ref=f2e530]:
+                  - generic [ref=f2e531]: 4 شهر
+                  - generic [ref=f2e532]: "0"
+                  - generic [ref=f2e535]: ·
+              - generic [ref=f2e542] [cursor=pointer]:
+                - generic [ref=f2e543]:
+                  - generic [ref=f2e544]:
+                    - checkbox [ref=f2e546]
+                    - link "عميل نقدي" [ref=f2e548]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00004
+                  - generic "تم تقديم المستند" [ref=f2e550]: مسجلة
+                  - 'generic "تاريخ الترحيل: 2026-05-16" [ref=f2e553]': 16-05-2026
+                  - 'generic "المجموع الإجمالي: 1725" [ref=f2e555]': ر.س 1,725.00
+                  - 'generic "المعرف ID: ACC-SINV-2026-00004" [ref=f2e559]': ACC-SINV-2026-00004
+                - generic [ref=f2e561]:
+                  - generic [ref=f2e562]: 6 شهر
+                  - generic [ref=f2e563]: "0"
+                  - generic [ref=f2e566]: ·
+              - generic [ref=f2e573] [cursor=pointer]:
+                - generic [ref=f2e574]:
+                  - generic [ref=f2e575]:
+                    - checkbox [ref=f2e577]
+                    - link "عميل نقدي" [ref=f2e579]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00008
+                  - generic "المستند في حالة مسودة" [ref=f2e581]: مسودة
+                  - 'generic "تاريخ الترحيل: 2026-08-19" [ref=f2e584]': 19-08-2026
+                  - 'generic "المجموع الإجمالي: 5175" [ref=f2e586]': ر.س 5,175.00
+                  - 'generic "المعرف ID: ACC-SINV-2026-00008" [ref=f2e590]': ACC-SINV-2026-00008
+                - generic [ref=f2e592]:
+                  - generic [ref=f2e593]: 3 شهر
+                  - generic [ref=f2e594]: "0"
+                  - generic [ref=f2e597]: ·
+              - generic [ref=f2e604] [cursor=pointer]:
+                - generic [ref=f2e605]:
+                  - generic [ref=f2e606]:
+                    - checkbox [ref=f2e608]
+                    - link "عبدالله" [ref=f2e610]:
+                      - /url: /app/sales-invoice/ACC-SINV-2026-00005
+                  - generic "المستند في حالة مسودة" [ref=f2e612]: مسودة
+                  - 'generic "تاريخ الترحيل: 2026-06-04" [ref=f2e615]': 04-06-2026
+                  - 'generic "المجموع الإجمالي: 74635" [ref=f2e617]': ر.س 74,635.00
+                  - 'generic "المعرف ID: ACC-SINV-2026-00005" [ref=f2e621]': ACC-SINV-2026-00005
+                - generic [ref=f2e623]:
+                  - generic [ref=f2e624]: 5 شهر
+                  - generic [ref=f2e625]: "0"
+                  - generic [ref=f2e628]: ·
+            - generic [ref=f2e635]:
+              - button "20" [ref=f2e636] [cursor=pointer]
+              - button "100" [ref=f2e637] [cursor=pointer]
+              - button "500" [ref=f2e638] [cursor=pointer]
+              - button "2500" [ref=f2e639] [cursor=pointer]
+    - contentinfo

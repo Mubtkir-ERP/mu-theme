@@ -160,7 +160,6 @@
             "Material Request",
             "Purchase Order",
             "Purchase Invoice",
-            "Landed Cost Voucher",
             "Request for Quotation",
             "Supplier Quotation"
           ]
@@ -174,8 +173,7 @@
             "Item Price",
             "Price List",
             "Product Bundle",
-            "Item Group",
-            "Promotional Scheme"
+            "Item Group"
           ]
         ],
 
@@ -186,7 +184,8 @@
             "Buying Settings",
             "Purchase Taxes and Charges Template",
             "Terms and Conditions Template",
-            "Pricing Rule"
+            "Pricing Rule",
+            "Landed Cost Voucher"
           ]
         ],
 
