@@ -128,47 +128,51 @@
     // Headers & Labels
     "Your Shortcuts": "اختصاراتك",
     "Start POS": "بدء نقطة البيع",
-    "Item": "المنتجات والمنتجات",
+    "Item": "المنتجات",
     "Pos Settings": "إعدادات نقاط البيع",
     "Pos Profile": "ملف نقطة البيع",
     "Pos Opening Shift": "فتح وردية نقطة البيع",
     "Pos Closing Shift": "إغلاق وردية نقطة البيع",
     "Pos Offer": "عروض نقاط البيع",
-    "Pos Coupon": "قسائم نقاط البيع",
-    "Voucher Balance": "رصيد القسائم مسبقة الدفع",
-    "Reports & Settings": "الإعدادات والتقارير",
-    "Settings & Reports": "الإعدادات والتقارير",
-    "Operations & POS": "العمليات ونقاط البيع",
-    "Point of Sale": "نقاط البيع",
+    "Pos Coupon": "أكواد الخصم",
+    "Voucher Balance": "رصيد قسائم الرصيد المسبق",
+    "Master Data & Settings": "البيانات الأساسية والإعدادات",
+    "Reports": "التقارير",
+    "Reports & Settings": "التقارير",
 
     // Card Titles
-    "Reports": "التقارير",
-    "Configuration": "الإعدادات والتكوين",
-    "Shift Management": "إدارة الورديات",
-    "Offers & Coupons": "العروض والقسائم الترويجية",
-    "Items": "المنتجات والمنتجات",
-    "Items & Products": "المنتجات والمنتجات",
-    "Vouchers": "القسائم مسبقة الدفع",
-    "Prepaid Vouchers": "القسائم مسبقة الدفع",
+    "Shifts & Sync": "الورديات والمزامنة",
+    "Products & Kitchen": "المنتجات والمطبخ",
+    "Offers & Discount Codes": "العروض وأكواد الخصم",
+    "Prepaid Vouchers": "قسائم الرصيد المسبق",
+    "Wallets": "المحافظ الإلكترونية",
+    "Hardware & Settings": "الأجهزة والإعدادات",
+    "POS Reports": "تقارير نقاط البيع",
 
-    // Links / Items
-    "Sales vs Shifts Report": "تقرير المبيعات مقابل الورديات",
-    "Cashier Performance Report": "تقرير أداء الكاشير",
-    "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
-    "Inventory Impact and Fast Movers Report": "تقرير أثر المخزون والمنتجات سريعة الحركة",
-    "Offline Sync and System Health Report": "تقرير المزامنة وصحة النظام",
-    "POS Settings": "إعدادات نقاط البيع",
-    "POS Profile": "ملف نقطة البيع",
+    // DocTypes & Reports
     "POS Opening Shift": "فتح وردية نقطة البيع",
     "POS Closing Shift": "إغلاق وردية نقطة البيع",
+    "Offline Invoice Sync": "مزامنة الفواتير غير المتصلة",
+    "Offline Customer Sync": "مزامنة العملاء غير المتصلين",
+    "POS Modifier Group": "مجموعات الإضافات",
+    "POS Kitchen Station": "محطات المطبخ",
     "POS Offer": "عروض نقاط البيع",
-    "POS Coupon": "قسائم نقاط البيع",
-    "Prepaid Voucher Report": "تقرير القسائم مسبقة الدفع",
-    "Prepaid Voucher Balance": "رصيد القسائم مسبقة الدفع",
-    "Prepaid Voucher Transaction": "حركات القسائم مسبقة الدفع",
-    "POS Invoice": "فاتورة نقطة البيع",
-    "Sales Invoice with Payment": "فواتير المبيعات مع الدفع",
-    "Shift Sales": "مبيعات الوردية"
+    "POS Coupon": "أكواد الخصم",
+    "Referral Code": "أكواد الإحالة",
+    "Prepaid Voucher Balance": "رصيد قسائم الرصيد المسبق",
+    "Prepaid Voucher Transaction": "حركات قسائم الرصيد المسبق",
+    "Wallet": "المحافظ",
+    "Wallet Transaction": "حركات المحافظ",
+    "POS Profile": "ملف نقطة البيع",
+    "POS Printer": "طابعات نقاط البيع",
+    "POS Settings": "إعدادات نقاط البيع",
+    "Sales vs Shifts Report": "تقرير المبيعات مقابل الورديات",
+    "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
+    "Cashier Performance Report": "تقرير أداء الكاشير",
+    "Inventory Impact and Fast Movers Report": "تقرير أثر المخزون والمنتجات سريعة الحركة",
+    "Prepaid Voucher Report": "تقرير قسائم الرصيد المسبق",
+    "Non-Taxable Delivery and Charges Report": "تقرير التوصيل والرسوم غير الضريبية",
+    "Offline Sync and System Health Report": "تقرير المزامنة وصحة النظام"
   };
 
   function translate(key) {
@@ -181,13 +185,12 @@
   ========================================================= */
   const reportNames = new Set([
     "Sales vs Shifts Report",
-    "Cashier Performance Report",
     "Payments and Cash Control Report",
+    "Cashier Performance Report",
     "Inventory Impact and Fast Movers Report",
-    "Offline Sync and System Health Report",
     "Prepaid Voucher Report",
-    "Sales Invoice with Payment",
-    "Shift Sales"
+    "Non-Taxable Delivery and Charges Report",
+    "Offline Sync and System Health Report"
   ]);
 
   const singleDocs = new Set([
@@ -207,12 +210,12 @@
     if (reportNames.has(itemName)) return false;
     if (singleDocs.has(itemName)) return false;
     if (/report|تقارير|تقرير/i.test(cardTitle) || /report|تقرير/i.test(itemName)) return false;
-    if (/setting|config|إعداد|اعداد|تكوين/i.test(cardTitle) || /setting|إعداد|اعداد/i.test(itemName)) return false;
+    if (/setting|config|إعداد|اعداد|تكوين/i.test(itemName)) return false;
     return true;
   }
 
   /* =========================================================
-     6. POS CYCLE (دورة نقاط البيع)
+     6. POS CYCLE (بدون عنوان فوقها)
   ========================================================= */
   const cycleCards = [
     {
@@ -227,19 +230,19 @@
     {
       step: 2,
       action: "pos",
-      labelAr: "بدء البيع",
-      labelEn: "Start POS",
+      labelAr: "شاشة الكاشير",
+      labelEn: "POS Screen",
       descAr: "تشغيل واجهة كاشير POS Next الحديثة وإصدار فواتير المبيعات فورياً.",
       descEn: "Launch modern POS Next cashier screen and conduct transactions."
     },
     {
       step: 3,
       action: "route",
-      doctype: "Prepaid Voucher Balance",
-      labelAr: "القسائم مسبقة الدفع",
-      labelEn: "Prepaid Vouchers",
-      descAr: "إدارة واستبدال أرصدة القسائم مسبقة الدفع وربطها بالفروع.",
-      descEn: "Track, manage, and redeem customer prepaid voucher balances."
+      doctype: "Offline Invoice Sync",
+      labelAr: "مراجعة فواتير الأوفلاين",
+      labelEn: "Offline Invoices",
+      descAr: "مراجعة ومتابعة مزامنة الفواتير المسجلة دون اتصال بالإنترنت.",
+      descEn: "Review and track synchronization of offline POS invoices."
     },
     {
       step: 4,
@@ -254,104 +257,120 @@
       step: 5,
       action: "report",
       report: "Sales vs Shifts Report",
-      labelAr: "تقارير الورديات",
-      labelEn: "Shift Reports",
+      labelAr: "تقرير مبيعات الوردية",
+      labelEn: "Shift Sales Report",
       descAr: "مراجعة وتحليل تقرير المبيعات مقابل الورديات والرقابة النقدية.",
       descEn: "Review sales performance across shifts and cash controls."
     }
   ];
 
   /* =========================================================
-     7. OVERVIEW / STATS (نظرة عامة — 4 بطاقات)
-     سحب الأرقام من فواتير نقاط البيع ودفتر الأستاذ والرصيد الفعلي
+     7. OVERVIEW / STATS (إجمالي مبيعات الوردية المفتوحة + طرق الدفع المحددة في الوردية)
   ========================================================= */
-  let invoiceCache = null;
-  function loadTodayPOSInvoices() {
-    if (!invoiceCache) {
-      invoiceCache = new Promise(resolve => {
-        try {
-          if (!window.frappe?.call) {
-            resolve([]);
-            return;
-          }
-          frappe.call({
-            method: "frappe.client.get_list",
-            args: {
-              doctype: "POS Invoice",
-              fields: ["name", "grand_total", "is_return"],
-              filters: {
-                docstatus: 1,
-                posting_date: today()
-              },
-              limit_page_length: 1000
-            },
-            async: true,
-            callback: r => resolve(r?.message || []),
-            error: () => resolve([])
-          });
-        } catch (e) {
-          resolve([]);
+  function callMethod(method, args) {
+    return new Promise((resolve, reject) => {
+      try {
+        if (!window.frappe?.call) {
+          resolve(null);
+          return;
         }
-      });
-    }
-    return invoiceCache;
+        frappe.call({
+          method,
+          args: args || {},
+          async: true,
+          callback: r => resolve(r?.message ?? null),
+          error: err => reject(err)
+        });
+      } catch (e) {
+        reject(e);
+      }
+    });
   }
 
-  const statsCards = [
-    {
-      id: "today-sales",
-      icon: "💰",
-      short: "SAR",
-      labelAr: "مبيعات اليوم",
-      labelEn: "Today's Sales",
-      currency: true,
-      fetch: async () => {
-        const rows = await loadTodayPOSInvoices();
-        let total = 0;
-        rows.forEach(r => {
-          if (Number(r.is_return || 0) !== 1) {
-            total += Number(r.grand_total || 0);
-          }
-        });
-        return total;
-      }
-    },
-    {
-      id: "today-invoices",
-      icon: "🧾",
-      short: "INV",
-      labelAr: "فواتير اليوم",
-      labelEn: "Today's Invoices",
-      fetch: async () => {
-        const rows = await loadTodayPOSInvoices();
-        let count = 0;
-        rows.forEach(r => {
-          if (Number(r.is_return || 0) !== 1) count++;
-        });
-        return count;
-      }
-    },
-    {
-      id: "open-shifts",
-      icon: "⏱️",
-      short: "SHIFT",
-      labelAr: "الورديات المفتوحة",
-      labelEn: "Open Shifts",
-      fetch: () => safeCount("POS Opening Shift", { docstatus: 1, status: "Open" })
-    },
-    {
-      id: "active-vouchers",
-      icon: "🎟️",
-      short: "VOUCHER",
-      labelAr: "القسائم النشطة",
-      labelEn: "Active Vouchers",
-      fetch: () => safeCount("Prepaid Voucher Balance", { current_balance: [">", 0] })
+  function paymentIcon(mode) {
+    const m = String(mode || "").toLowerCase();
+    if (/cash|نقد|كاش/.test(m)) return "💵";
+    if (/bank|card|mada|visa|شبكة|مدى|بنك|تحويل|بطاقة/.test(m)) return "🏦";
+    if (/keeta|jahez|hunger|toyou|mrsool|delivery|كيتا|جاهز|هنقر|مرسول|توصيل/.test(m)) return "🛵";
+    return "💳";
+  }
+
+  async function loadOpenShiftStats() {
+    const openShifts = await callMethod("frappe.client.get_list", {
+      doctype: "POS Opening Shift",
+      fields: ["name", "pos_profile", "user", "period_start_date"],
+      filters: { docstatus: 1, status: "Open" },
+      order_by: "period_start_date desc",
+      limit_page_length: 20
+    }).catch(() => []);
+
+    if (!Array.isArray(openShifts) || openShifts.length === 0) {
+      return { totalSales: 0, paymentTotals: [], openShiftCount: 0 };
     }
-  ];
+
+    let totalSales = 0;
+    const paymentMap = new Map();
+
+    for (const shift of openShifts) {
+      let handled = false;
+      try {
+        const closingData = await callMethod("pos_next.api.shifts.get_closing_shift_data", {
+          opening_shift: shift.name
+        });
+        if (closingData && typeof closingData === "object") {
+          totalSales += Number(closingData.grand_total || 0);
+          const rows = Array.isArray(closingData.payment_reconciliation)
+            ? closingData.payment_reconciliation
+            : [];
+          rows.forEach(row => {
+            const mop = row.mode_of_payment;
+            if (!mop) return;
+            const collected = Number(row.expected_amount || 0) - Number(row.opening_amount || 0);
+            paymentMap.set(mop, (paymentMap.get(mop) || 0) + collected);
+          });
+          handled = true;
+        }
+      } catch (e) {
+        handled = false;
+      }
+
+      if (!handled) {
+        try {
+          const shiftDoc = await callMethod("frappe.client.get", {
+            doctype: "POS Opening Shift",
+            name: shift.name
+          });
+          const details = Array.isArray(shiftDoc?.balance_details) ? shiftDoc.balance_details : [];
+          details.forEach(d => {
+            if (d.mode_of_payment && !paymentMap.has(d.mode_of_payment)) {
+              paymentMap.set(d.mode_of_payment, 0);
+            }
+          });
+          const invoices = await callMethod("frappe.client.get_list", {
+            doctype: "Sales Invoice",
+            fields: ["name", "grand_total", "is_return"],
+            filters: { docstatus: 1, posa_pos_opening_shift: shift.name },
+            limit_page_length: 500
+          });
+          if (Array.isArray(invoices)) {
+            invoices.forEach(inv => {
+              totalSales += Number(inv.grand_total || 0);
+            });
+          }
+        } catch (e) {}
+      }
+    }
+
+    const paymentTotals = Array.from(paymentMap.entries()).map(([mode, amount]) => ({
+      mode,
+      amount
+    }));
+
+    return { totalSales, paymentTotals, openShiftCount: openShifts.length };
+  }
 
   /* =========================================================
-     8. SHORTCUTS (اختصاراتك — Exact posnext.json order)
-     الالتزام التام بألوان الهوية: Primary #3867AE | Hover #0F84B5
+     8. SHORTCUTS (8 اختصارات — صفّان × 4 أعمدة)
   ========================================================= */
   const shortcuts = [
     {
@@ -360,27 +379,6 @@
       labelEn: "Start POS",
       type: "pos",
       highlight: true
-    },
-    {
-      name: "Item",
-      labelAr: "المنتجات والمنتجات",
-      labelEn: "Items",
-      type: "route",
-      doctype: "Item"
-    },
-    {
-      name: "Pos Settings",
-      labelAr: "إعدادات نقاط البيع",
-      labelEn: "POS Settings",
-      type: "route",
-      doctype: "POS Settings"
-    },
-    {
-      name: "Pos Profile",
-      labelAr: "ملف نقطة البيع",
-      labelEn: "POS Profile",
-      type: "route",
-      doctype: "POS Profile"
     },
     {
       name: "Pos Opening Shift",
@@ -397,6 +395,13 @@
       doctype: "POS Closing Shift"
     },
     {
+      name: "Item",
+      labelAr: "المنتجات",
+      labelEn: "Products",
+      type: "route",
+      doctype: "Item"
+    },
+    {
       name: "Pos Offer",
       labelAr: "عروض نقاط البيع",
       labelEn: "POS Offer",
@@ -404,91 +409,104 @@
       doctype: "POS Offer"
     },
     {
-      name: "Pos Coupon",
-      labelAr: "قسائم نقاط البيع",
-      labelEn: "POS Coupon",
-      type: "route",
-      doctype: "POS Coupon"
-    },
-    {
       name: "Voucher Balance",
-      labelAr: "رصيد القسائم مسبقة الدفع",
-      labelEn: "Voucher Balance",
+      labelAr: "رصيد قسائم الرصيد المسبق",
+      labelEn: "Prepaid Vouchers",
       type: "route",
       doctype: "Prepaid Voucher Balance"
     },
     {
-      name: "Shift Sales",
-      labelAr: "مبيعات الوردية",
-      labelEn: "Shift Sales",
+      name: "Wallet",
+      labelAr: "المحافظ",
+      labelEn: "Wallets",
       type: "route",
-      doctype: "Shift Sales"
+      doctype: "Wallet"
+    },
+    {
+      name: "Pos Profile",
+      labelAr: "ملف نقطة البيع",
+      labelEn: "POS Profile",
+      type: "route",
+      doctype: "POS Profile"
     }
   ];
 
   /* =========================================================
-     9. CARDS & LINKS (Exact posnext.json structure & order)
-     أيقونات معبرة للمربعات دون عشوائية ودون تكرار
+     9. CARDS & LINKS (البيانات الأساسية والإعدادات + التقارير)
   ========================================================= */
   const sections = [
     [
-      "Operations & POS",
+      "Master Data & Settings",
       [
         [
-          "Shift Management",
+          "Shifts & Sync",
           "⏱️",
           [
             "POS Opening Shift",
-            "POS Closing Shift"
+            "POS Closing Shift",
+            "Offline Invoice Sync",
+            "Offline Customer Sync"
+          ]
+        ],
+        [
+          "Products & Kitchen",
+          "📦",
+          [
+            "Item",
+            "POS Modifier Group",
+            "POS Kitchen Station"
+          ]
+        ],
+        [
+          "Offers & Discount Codes",
+          "🏷️",
+          [
+            "POS Offer",
+            "POS Coupon",
+            "Referral Code"
           ]
         ],
         [
           "Prepaid Vouchers",
-          "💳",
+          "🎟️",
           [
             "Prepaid Voucher Balance",
-            "Prepaid Voucher Transaction",
-            "Prepaid Voucher Report"
+            "Prepaid Voucher Transaction"
           ]
         ],
         [
-          "Items & Products",
-          "📦",
+          "Wallets",
+          "💳",
           [
-            "Item"
+            "Wallet",
+            "Wallet Transaction"
           ]
         ],
         [
-          "Offers & Coupons",
-          "🏷️",
+          "Hardware & Settings",
+          "⚙️",
           [
-            "POS Offer",
-            "POS Coupon"
+            "POS Profile",
+            "POS Printer",
+            "POS Settings"
           ]
         ]
       ]
     ],
     [
-      "Settings & Reports",
+      "Reports",
       [
         [
-          "Configuration",
-          "⚙️",
-          [
-            "POS Profile",
-            "POS Settings"
-          ]
-        ],
-        [
-          "Reports",
+          "POS Reports",
           "📊",
           [
             "Sales vs Shifts Report",
-            "Cashier Performance Report",
             "Payments and Cash Control Report",
+            "Cashier Performance Report",
             "Inventory Impact and Fast Movers Report",
-            "Offline Sync and System Health Report",
-            "Sales Invoice with Payment"
+            "Prepaid Voucher Report",
+            "Non-Taxable Delivery and Charges Report",
+            "Offline Sync and System Health Report"
           ]
         ]
       ]
@@ -558,14 +576,14 @@
     },
     "POS Coupon": {
       icon: "🎟️",
-      summaryAr: "إنشاء قسائم وأكواد الخصم الترويجية لنقاط البيع مع تحديد سقف الخصم وشروط الاستخدام.",
-      summaryEn: "Create promotional coupon codes for POS with usage limits and discount rules.",
+      summaryAr: "إنشاء أكواد الخصم الترويجية لنقاط البيع مع تحديد سقف الخصم وشروط الاستخدام.",
+      summaryEn: "Create promotional discount codes for POS with usage limits and discount rules.",
       stepsAr: [
-        "اضغط «قسيمة نقطة بيع جديدة»",
-        "أدخل كود القسيمة واسمها التجاري",
+        "اضغط «كود خصم جديد»",
+        "أدخل كود الخصم واسمه",
         "حدد نوع الخصم (نسبة مئوية أو مبلغ ثابت)",
         "حدد الحد الأقصى لمرات الاستخدام وتاريخ الصلاحية",
-        "احفظ القسيمة لتكون جاهزة للإدخال عند الدفع"
+        "احفظ الكود ليكون جاهزاً للإدخال عند الدفع"
       ],
       stepsEn: [
         "Click «New POS Coupon»",
@@ -577,8 +595,8 @@
     },
     "Item": {
       icon: "📦",
-      summaryAr: "تعريف وتعديل بيانات المنتجات والمنتجات، والباركود، وأسعار البيع، والوحدات.",
-      summaryEn: "Manage item masters, barcodes, selling prices, and units of measure.",
+      summaryAr: "تعريف وتعديل بيانات المنتجات، والباركود، وأسعار البيع، والوحدات.",
+      summaryEn: "Manage product masters, barcodes, selling prices, and units of measure.",
       stepsAr: [
         "اضغط «منتج جديد»",
         "أدخل كود المنتج واسمه التجاري",
@@ -596,36 +614,36 @@
     },
     "Prepaid Voucher Balance": {
       icon: "💳",
-      summaryAr: "استعراض ومتابعة أرصدة القسائم مسبقة الدفع لكل عميل وتفاصيل تخصيصها للفروع.",
+      summaryAr: "استعراض ومتابعة أرصدة قسائم الرصيد المسبق لكل عميل وتفاصيل تخصيصها للفروع.",
       summaryEn: "View and monitor customer prepaid voucher balances and branch allocations.",
       stepsAr: [
-        "فتح شاشة أرصدة القسائم مسبقة الدفع",
-        "البحث عن العميل أو رقم القسيمة",
-        "استعراض الرصيد الكلي والرصيد المخصص للفرع",
-        "متابعة الحركات والمبالغ المصروفة والمتبقية"
+        "فتح شاشة أرصدة قسائم الرصيد المسبق",
+        "البحث عن العميل أو الفرع",
+        "استعراض الرصيد الكلي والرصيد المتبقي وتاريخ الانتهاء",
+        "متابعة الكميات المشتراة والمصروفة"
       ],
       stepsEn: [
         "Open Prepaid Voucher Balance list",
-        "Search by customer or voucher reference",
-        "View total balance and branch-allocated balances",
-        "Review usage history, redeemed amounts, and remaining balance"
+        "Search by customer or branch",
+        "View total purchased, redeemed, and remaining balance",
+        "Review expiry dates and usage history"
       ]
     },
     "Prepaid Voucher Transaction": {
       icon: "📝",
-      summaryAr: "سجل حركات شحن واستبدال القسائم مسبقة الدفع وربطها بفواتير نقاط البيع والورديات.",
-      summaryEn: "Ledger of all prepaid voucher issue and redemption transactions linked to POS invoices.",
+      summaryAr: "سجل حركات شراء وصرف قسائم الرصيد المسبق وربطها بفواتير نقاط البيع والورديات.",
+      summaryEn: "Ledger of all prepaid voucher purchase and redemption transactions linked to POS shifts.",
       stepsAr: [
-        "فتح سجل حركات القسائم",
+        "فتح سجل حركات قسائم الرصيد المسبق",
         "استعراض المعاملات حسب التاريخ أو العميل",
-        "مراجعة نوع الحركة (شحن / صرف)",
-        "التحقق من الفاتورة والوردية المرتبطة بكل حركة"
+        "مراجعة نوع الحركة (شراء / صرف)",
+        "التحقق من الوردية وحركة المخزون المرتبطة بكل عملية"
       ],
       stepsEn: [
         "Open Prepaid Voucher Transactions",
         "Filter entries by date, customer, or type",
-        "Inspect transaction type (Credit / Debit)",
-        "Verify linked POS invoice and cashier shift"
+        "Inspect transaction type (Purchase / Redeem)",
+        "Verify linked shift and stock entry"
       ]
     }
   };
@@ -754,9 +772,6 @@
 
     cycleSection.innerHTML = `
       <section class="erp-cycle-container">
-        <h2 class="erp-section-title erp-cycle-title">
-          ${isArabic ? "دورة نقاط البيع" : "Point of Sale Cycle"}
-        </h2>
         <div class="erp-cycle-grid">
           ${cardsHtml}
         </div>
@@ -783,44 +798,70 @@
   }
 
   /* =========================================================
-     14. RENDER STATS (أرقام إنجليزية ومحاذاة يمين في العربي)
+     14. RENDER STATS (إجمالي مبيعات الوردية المفتوحة + طرق الدفع المحددة في الوردية)
   ========================================================= */
+  function renderStatsCardHtml(icon, valueText, labelText, toneIndex) {
+    const tone = ((toneIndex % 4) + 1);
+    return `
+      <div class="erp-stat-card overview-tone-${tone}">
+        <div class="erp-stat-icon">${icon || "📊"}</div>
+        <div class="erp-stat-info">
+          <span class="erp-stat-value">${escapeHtml(valueText)}</span>
+          <span class="erp-stat-label">${escapeHtml(labelText)}</span>
+        </div>
+      </div>
+    `;
+  }
+
   function renderStats() {
     if (!statsSection) return;
 
-    const cardsHtml = statsCards.map((card, index) => {
-      return `
-        <div class="erp-stat-card overview-tone-${index + 1}">
-          <div class="erp-stat-icon">${card.icon || "📊"}</div>
-          <div class="erp-stat-info">
-            <span class="erp-stat-value" data-pos-stat="${card.id}">0</span>
-            <span class="erp-stat-label">${escapeHtml(isArabic ? card.labelAr : card.labelEn)}</span>
-          </div>
-        </div>
-      `;
-    }).join("");
+    const currencySuffix = isArabic ? " ر.س" : " SAR";
+    const totalLabel = isArabic ? "إجمالي مبيعات الوردية المفتوحة" : "Open Shift Total Sales";
 
     statsSection.innerHTML = `
       <section class="erp-overview-container">
-        <h2 class="erp-section-title">${isArabic ? "نظرة عامة" : "Overview"}</h2>
-        <div class="erp-stats-grid">${cardsHtml}</div>
+        <h2 class="erp-section-title">${isArabic ? "الإحصائيات" : "Statistics"}</h2>
+        <div class="erp-stats-grid" data-pos-stats-grid>
+          ${renderStatsCardHtml("💰", formatCurrency(0) + currencySuffix, totalLabel, 0)}
+        </div>
       </section>
     `;
 
-    statsCards.forEach(card => {
-      Promise.resolve()
-        .then(() => card.fetch())
-        .then(val => {
-          const el = statsSection.querySelector(`[data-pos-stat="${card.id}"]`);
-          if (!el) return;
-          if (card.currency) {
-            el.textContent = formatCurrency(val) + (isArabic ? " ر.س" : " SAR");
-          } else {
-            el.textContent = formatNumber(val);
-          }
-        })
-        .catch(() => {});
-    });
+    loadOpenShiftStats()
+      .then(({ totalSales, paymentTotals, openShiftCount }) => {
+        const grid = statsSection.querySelector("[data-pos-stats-grid]");
+        if (!grid) return;
+
+        const cards = [
+          renderStatsCardHtml("💰", formatCurrency(totalSales) + currencySuffix, totalLabel, 0)
+        ];
+
+        if (paymentTotals.length > 0) {
+          paymentTotals.forEach((p, idx) => {
+            cards.push(
+              renderStatsCardHtml(
+                paymentIcon(p.mode),
+                formatCurrency(p.amount) + currencySuffix,
+                p.mode,
+                idx + 1
+              )
+            );
+          });
+        } else {
+          cards.push(
+            renderStatsCardHtml(
+              "⏱️",
+              formatNumber(openShiftCount),
+              isArabic ? "الورديات المفتوحة" : "Open Shifts",
+              1
+            )
+          );
+        }
+
+        grid.innerHTML = cards.join("");
+      })
+      .catch(() => {});
   }
 
   /* =========================================================
@@ -867,7 +908,7 @@
     if (!content) return;
 
     content.innerHTML = sections.map((sec, secIndex) => {
-      const secTitle = isArabic ? "التقارير والإعدادات" : "Reports & Settings";
+      const secTitle = translate(sec[0]);
       const cardsHtml = sec[1].map((card, cardIndex) => {
         const cardTitle = card[0];
         const cardIcon = card[1];
