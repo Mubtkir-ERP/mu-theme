@@ -42,7 +42,7 @@
   {
    "fieldname": "title",
    "fieldtype": "Data",
-   "label": " Title"
+   "label": "Title"
   },
   {
    "default": "razor",

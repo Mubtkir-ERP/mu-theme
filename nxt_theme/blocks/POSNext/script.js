@@ -135,7 +135,7 @@
     "Pos Closing Shift": "إغلاق وردية نقطة البيع",
     "Pos Offer": "عروض نقاط البيع",
     "Pos Coupon": "أكواد الخصم",
-    "Voucher Balance": "رصيد قسائم الرصيد المسبق",
+    "Voucher Balance": "رصيد قسائم الدفع المسبق",
     "Master Data & Settings": "البيانات الأساسية والإعدادات",
     "Reports": "التقارير",
     "Reports & Settings": "التقارير",
@@ -144,7 +144,7 @@
     "Shifts & Sync": "الورديات والمزامنة",
     "Products & Kitchen": "المنتجات والمطبخ",
     "Offers & Discount Codes": "العروض وأكواد الخصم",
-    "Prepaid Vouchers": "قسائم الرصيد المسبق",
+    "Prepaid Vouchers": "قسائم الدفع المسبق",
     "Wallets": "المحافظ الإلكترونية",
     "Hardware & Settings": "الأجهزة والإعدادات",
     "POS Reports": "تقارير نقاط البيع",
@@ -159,8 +159,8 @@
     "POS Offer": "عروض نقاط البيع",
     "POS Coupon": "أكواد الخصم",
     "Referral Code": "أكواد الإحالة",
-    "Prepaid Voucher Balance": "رصيد قسائم الرصيد المسبق",
-    "Prepaid Voucher Transaction": "حركات قسائم الرصيد المسبق",
+    "Prepaid Voucher Balance": "رصيد قسائم الدفع المسبق",
+    "Prepaid Voucher Transaction": "حركات قسائم الدفع المسبق",
     "Wallet": "المحافظ",
     "Wallet Transaction": "حركات المحافظ",
     "POS Profile": "ملف نقطة البيع",
@@ -170,7 +170,7 @@
     "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
     "Cashier Performance Report": "تقرير أداء الكاشير",
     "Inventory Impact and Fast Movers Report": "تقرير أثر المخزون والمنتجات سريعة الحركة",
-    "Prepaid Voucher Report": "تقرير قسائم الرصيد المسبق",
+    "Prepaid Voucher Report": "تقرير قسائم الدفع المسبق",
     "Non-Taxable Delivery and Charges Report": "تقرير التوصيل والرسوم غير الضريبية",
     "Offline Sync and System Health Report": "تقرير المزامنة وصحة النظام"
   };
@@ -203,14 +203,11 @@
 
   /* =========================================================
      5. DETAILS BUTTON RULE
-     الشرط الإلزامي: زر تفاصيل لكل الشاشات بدون استثناء
-     ولكن الإعدادات والتقارير ممنوع وضع زر تفاصيل لها
+     زر تفاصيل للشاشات والإعدادات ويُمنع للتقارير فقط
   ========================================================= */
   function hasDetailsButton(cardTitle, itemName) {
     if (reportNames.has(itemName)) return false;
-    if (singleDocs.has(itemName)) return false;
     if (/report|تقارير|تقرير/i.test(cardTitle) || /report|تقرير/i.test(itemName)) return false;
-    if (/setting|config|إعداد|اعداد|تكوين/i.test(itemName)) return false;
     return true;
   }
 
@@ -237,15 +234,6 @@
     },
     {
       step: 3,
-      action: "route",
-      doctype: "Offline Invoice Sync",
-      labelAr: "مراجعة فواتير الأوفلاين",
-      labelEn: "Offline Invoices",
-      descAr: "مراجعة ومتابعة مزامنة الفواتير المسجلة دون اتصال بالإنترنت.",
-      descEn: "Review and track synchronization of offline POS invoices."
-    },
-    {
-      step: 4,
       action: "new",
       doctype: "POS Closing Shift",
       labelAr: "إغلاق الوردية",
@@ -254,7 +242,7 @@
       descEn: "Count cash, reconcile shift sales and payment modes, and close shift."
     },
     {
-      step: 5,
+      step: 4,
       action: "report",
       report: "Sales vs Shifts Report",
       labelAr: "تقرير مبيعات الوردية",
@@ -370,7 +358,7 @@
   }
 
   /* =========================================================
-     8. SHORTCUTS (8 اختصارات — صفّان × 4 أعمدة)
+     8. SHORTCUTS (4 اختصارات — صف واحد × 4 أعمدة)
   ========================================================= */
   const shortcuts = [
     {
@@ -400,34 +388,6 @@
       labelEn: "Products",
       type: "route",
       doctype: "Item"
-    },
-    {
-      name: "Pos Offer",
-      labelAr: "عروض نقاط البيع",
-      labelEn: "POS Offer",
-      type: "route",
-      doctype: "POS Offer"
-    },
-    {
-      name: "Voucher Balance",
-      labelAr: "رصيد قسائم الرصيد المسبق",
-      labelEn: "Prepaid Vouchers",
-      type: "route",
-      doctype: "Prepaid Voucher Balance"
-    },
-    {
-      name: "Wallet",
-      labelAr: "المحافظ",
-      labelEn: "Wallets",
-      type: "route",
-      doctype: "Wallet"
-    },
-    {
-      name: "Pos Profile",
-      labelAr: "ملف نقطة البيع",
-      labelEn: "POS Profile",
-      type: "route",
-      doctype: "POS Profile"
     }
   ];
 
@@ -614,10 +574,10 @@
     },
     "Prepaid Voucher Balance": {
       icon: "💳",
-      summaryAr: "استعراض ومتابعة أرصدة قسائم الرصيد المسبق لكل عميل وتفاصيل تخصيصها للفروع.",
+      summaryAr: "استعراض ومتابعة أرصدة قسائم الدفع المسبق لكل عميل وتفاصيل تخصيصها للفروع.",
       summaryEn: "View and monitor customer prepaid voucher balances and branch allocations.",
       stepsAr: [
-        "فتح شاشة أرصدة قسائم الرصيد المسبق",
+        "فتح شاشة أرصدة قسائم الدفع المسبق",
         "البحث عن العميل أو الفرع",
         "استعراض الرصيد الكلي والرصيد المتبقي وتاريخ الانتهاء",
         "متابعة الكميات المشتراة والمصروفة"
@@ -631,10 +591,10 @@
     },
     "Prepaid Voucher Transaction": {
       icon: "📝",
-      summaryAr: "سجل حركات شراء وصرف قسائم الرصيد المسبق وربطها بفواتير نقاط البيع والورديات.",
+      summaryAr: "سجل حركات شراء وصرف قسائم الدفع المسبق وربطها بفواتير نقاط البيع والورديات.",
       summaryEn: "Ledger of all prepaid voucher purchase and redemption transactions linked to POS shifts.",
       stepsAr: [
-        "فتح سجل حركات قسائم الرصيد المسبق",
+        "فتح سجل حركات قسائم الدفع المسبق",
         "استعراض المعاملات حسب التاريخ أو العميل",
         "مراجعة نوع الحركة (شراء / صرف)",
         "التحقق من الوردية وحركة المخزون المرتبطة بكل عملية"
@@ -644,6 +604,23 @@
         "Filter entries by date, customer, or type",
         "Inspect transaction type (Purchase / Redeem)",
         "Verify linked shift and stock entry"
+      ]
+    },
+    "POS Settings": {
+      icon: "⚙️",
+      summaryAr: "ضبط الإعدادات العامة لنظام نقاط البيع مثل سلوك الفوترة، الطباعة، الوضع غير المتصل، والخصومات.",
+      summaryEn: "Configure global POS Next settings including invoicing behavior, printing, offline mode, and discounts.",
+      stepsAr: [
+        "فتح شاشة إعدادات نقاط البيع",
+        "تفعيل أو تعطيل الخيارات المطلوبة لبيئة العمل (مثل الأوفلاين أو المطبخ)",
+        "مراجعة إعدادات الطباعة والمدفوعات الافتراضية",
+        "اضغط حفظ لتطبيق الإعدادات على جميع نقاط البيع"
+      ],
+      stepsEn: [
+        "Open POS Settings",
+        "Enable or disable required operational options (e.g., offline mode, kitchen)",
+        "Review default printing and payment preferences",
+        "Save to apply settings across POS terminals"
       ]
     }
   };
