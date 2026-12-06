@@ -5,6 +5,7 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "tab_general",
   "section_break_zuvh",
   "title",
   "skin",
@@ -19,10 +20,20 @@
   "email",
   "column_break_contact",
   "website",
+  "tab_blocks",
   "section_break_workspaces",
-  "workspace_mappings"
+  "workspace_mappings",
+  "tab_workspace_order",
+  "section_break_workspace_order",
+  "fetch_workspaces_btn",
+  "workspace_orders"
  ],
  "fields": [
+  {
+   "fieldname": "tab_general",
+   "fieldtype": "Tab Break",
+   "label": "General Settings"
+  },
   {
    "fieldname": "section_break_zuvh",
    "fieldtype": "Section Break",
@@ -102,6 +113,11 @@
    "default": "www.mubtkir.com"
   },
   {
+   "fieldname": "tab_blocks",
+   "fieldtype": "Tab Break",
+   "label": "Blocks"
+  },
+  {
    "fieldname": "section_break_workspaces",
    "fieldtype": "Section Break",
    "label": "Workspace Blocks Mapping"
@@ -111,6 +127,27 @@
    "fieldtype": "Table",
    "label": "Workspace Blocks",
    "options": "Theme Workspace Mapping"
+  },
+  {
+   "fieldname": "tab_workspace_order",
+   "fieldtype": "Tab Break",
+   "label": "Workspace Order"
+  },
+  {
+   "fieldname": "section_break_workspace_order",
+   "fieldtype": "Section Break",
+   "label": "Sidebar Workspace Ordering"
+  },
+  {
+   "fieldname": "fetch_workspaces_btn",
+   "fieldtype": "Button",
+   "label": "Fetch Current Workspaces"
+  },
+  {
+   "fieldname": "workspace_orders",
+   "fieldtype": "Table",
+   "label": "Workspace Order",
+   "options": "Theme Workspace Order"
   }
  ],
  "index_web_pages_for_search": 1,

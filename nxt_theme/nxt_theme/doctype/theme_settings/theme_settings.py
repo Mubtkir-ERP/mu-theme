@@ -39,6 +39,13 @@ class ThemeSettings(Document):
 		if self.title and self.title.strip().lower() in ("nextash", "nextach", "nxt"):
 			self.title = "MUBTKIR ERP"
 
+		if self.has_value_changed("workspace_orders") and frappe.session.user != "Administrator":
+			frappe.throw(_("Only Administrator can modify workspace ordering"), frappe.PermissionError)
+
+	def on_update(self):
+		if frappe.session.user == "Administrator" and self.get("workspace_orders"):
+			apply_workspace_orders(self.get("workspace_orders"))
+
 
 def boot_session(bootinfo):
 	try:
@@ -637,3 +644,49 @@ def apply_all_blocks_to_workspaces(auto_run=False):
 		"skipped": skipped_workspaces,
 		"count": len(updated_workspaces),
 	}
+
+
+@frappe.whitelist()
+def get_current_workspaces_order():
+	"""جلب مساحات العمل العامة الحالية مع أرقام ترتيبها (sequence_id) لـ Administrator فقط"""
+	check_super_admin_only()
+
+	workspaces = frappe.get_all(
+		"Workspace",
+		filters={"public": 1},
+		fields=["name", "title", "label", "sequence_id", "is_hidden"],
+		order_by="sequence_id asc, title asc",
+		limit_page_length=0,
+	)
+
+	result = []
+	for ws in workspaces:
+		result.append({
+			"workspace": ws.get("name"),
+			"workspace_title": ws.get("title") or ws.get("label") or ws.get("name"),
+			"sequence_id": float(ws.get("sequence_id") or 0),
+			"is_hidden": 1 if ws.get("is_hidden") else 0,
+		})
+	return result
+
+
+def apply_workspace_orders(rows):
+	"""تحديث sequence_id في مساحات العمل عند حفظ Theme Settings"""
+	check_super_admin_only()
+
+	updated = 0
+	for row in rows or []:
+		ws_name = row.get("workspace")
+		if not ws_name or not frappe.db.exists("Workspace", ws_name):
+			continue
+		seq_val = float(row.get("sequence_id") or 0)
+		frappe.db.set_value("Workspace", ws_name, "sequence_id", seq_val, update_modified=False)
+		updated += 1
+
+	if updated:
+		frappe.db.commit()
+		try:
+			frappe.clear_cache()
+		except Exception:
+			pass
+	return updated

@@ -1,0 +1,62 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-06 15:25:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "workspace",
+  "workspace_title",
+  "sequence_id",
+  "is_hidden"
+ ],
+ "fields": [
+  {
+   "columns": 4,
+   "fieldname": "workspace",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Workspace",
+   "options": "Workspace",
+   "reqd": 1
+  },
+  {
+   "columns": 4,
+   "fieldname": "workspace_title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "default": "0",
+   "fieldname": "sequence_id",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Sequence"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "is_hidden",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Hidden",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-06 15:25:00.000000",
+ "modified_by": "Administrator",
+ "module": "NXT Theme",
+ "name": "Theme Workspace Order",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

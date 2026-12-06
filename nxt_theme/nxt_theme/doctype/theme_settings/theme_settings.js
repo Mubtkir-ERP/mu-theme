@@ -56,6 +56,12 @@ frappe.ui.form.on("Theme Settings", {
 		if (isAr) {
 			frm.set_df_property("disable_fullscreen_icon", "label", "تعطيل أيقونة توسيع الصفحة");
 			frm.set_df_property("disable_company_switcher_icon", "label", "تعطيل أيقونة اختيار الشركات");
+			frm.set_df_property("tab_general", "label", "الإعدادات العامة");
+			frm.set_df_property("tab_blocks", "label", "الكتل");
+			frm.set_df_property("tab_workspace_order", "label", "ترتيب الورك سبيس");
+			frm.set_df_property("section_break_workspace_order", "label", "ترتيب مساحات العمل في القائمة الجانبية");
+			frm.set_df_property("fetch_workspaces_btn", "label", "سحب مساحات العمل وأرقامها الحالية");
+			frm.set_df_property("workspace_orders", "label", "جدول ترتيب مساحات العمل");
 		}
 
 		const isAdministrator = frappe.session.user === "Administrator";
@@ -65,8 +71,13 @@ frappe.ui.form.on("Theme Settings", {
 				"phone",
 				"email",
 				"website",
+				"tab_blocks",
 				"section_break_workspaces",
 				"workspace_mappings",
+				"tab_workspace_order",
+				"section_break_workspace_order",
+				"fetch_workspaces_btn",
+				"workspace_orders",
 			],
 			isAdministrator
 		);
@@ -175,6 +186,39 @@ frappe.ui.form.on("Theme Settings", {
 				}
 			}
 		).addClass("btn-primary");
+	},
+	fetch_workspaces_btn: function (frm) {
+		if (frappe.session.user !== "Administrator") return;
+
+		const isAr = (frappe.boot && (frappe.boot.lang === "ar" || frappe.boot.language === "ar")) ||
+					 document.documentElement.dir === "rtl" ||
+					 document.documentElement.lang === "ar";
+
+		frappe.call({
+			method: "nxt_theme.nxt_theme.doctype.theme_settings.theme_settings.get_current_workspaces_order",
+			freeze: true,
+			freeze_message: isAr ? "جاري سحب مساحات العمل الحالية..." : "Fetching current workspaces...",
+			callback: function (r) {
+				if (r && Array.isArray(r.message)) {
+					frm.clear_table("workspace_orders");
+					r.message.forEach(function (row) {
+						const child = frm.add_child("workspace_orders");
+						child.workspace = row.workspace;
+						child.workspace_title = row.workspace_title;
+						child.sequence_id = row.sequence_id;
+						child.is_hidden = row.is_hidden;
+					});
+					frm.refresh_field("workspace_orders");
+					frm.dirty();
+					frappe.show_alert({
+						message: isAr
+							? "تم سحب مساحات العمل! عدّل أرقام الترتيب ثم اضغط حفظ لتحديث القائمة الجانبية."
+							: "Workspaces loaded! Edit the sequence numbers and click Save to update the sidebar.",
+						indicator: "blue",
+					});
+				}
+			},
+		});
 	},
 	after_save: function (frm) {
 		const selectedSize = frm.doc.font_size || "default";
