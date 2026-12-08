@@ -45,6 +45,7 @@ LUCIDE_WORKSPACE_ICONS = {
 	"POSNext": "receipt",
 	"Gold Management": "gem",
 	"Healthcare": "heart-pulse",
+	"AI Creator": "bot",
 }
 
 def execute():
