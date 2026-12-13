@@ -170,6 +170,7 @@
           "🏢",
           [
             "Asset",
+            "Composite Asset",
             "Location",
             "Asset Category",
             "Asset Movement",
@@ -201,7 +202,6 @@
           [
             "Asset Depreciation Ledger",
             "Asset Depreciations and Balances",
-            "Asset Maintenance",
             "Asset Activity"
           ]
         ]
@@ -223,6 +223,7 @@
     // البطاقة ١: الأصول
     "Assets": "الأصول",
     "Asset": "الأصول",
+    "Composite Asset": "أصل مركب",
     "Location": "الموقع",
     "Asset Location": "الموقع",
     "Asset Category": "فئة الأصول",
@@ -290,6 +291,24 @@
         "Select asset location, department, and custodian",
         "Configure depreciation settings (method and number of depreciations)",
         "Click «Save» then «Submit» to activate asset"
+      ]
+    },
+
+    "Composite Asset": {
+      icon: "🧩",
+      summaryAr: "إنشاء أصل مركب يتكون من عدة مكونات أو أصول فرعية مجمّعة في أصل ثابت واحد لمتابعة قيمته وإهلاكه.",
+      summaryEn: "Create a composite asset composed of multiple components or sub-assets consolidated into a single fixed asset.",
+      stepsAr: [
+        "اضغط «فتح الشاشة» لفتح نموذج أصل جديد مع تفعيل خيار «أصل مركب» تلقائياً",
+        "أدخل اسم الأصل وفئة الأصل والموقع",
+        "أضف المكونات المرتبطة بالأصل المركب",
+        "اضغط «حفظ» ثم «تسجيل»"
+      ],
+      stepsEn: [
+        "Click «Open Screen» to open a new Asset form with Composite Asset enabled",
+        "Enter asset name, category, and location",
+        "Link components to the composite asset",
+        "Click «Save» then «Submit»"
       ]
     },
 
@@ -790,6 +809,12 @@
 
   function openRoute(name) {
     if (!window.frappe || typeof frappe.set_route !== "function") return;
+    if (name === "Composite Asset") {
+      if (typeof frappe.new_doc === "function") {
+        frappe.new_doc("Asset", { is_composite_asset: 1 });
+      }
+      return;
+    }
     if (reportNames.has(name)) {
       frappe.set_route("query-report", name);
       return;

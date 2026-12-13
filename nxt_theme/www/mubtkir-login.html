@@ -219,40 +219,6 @@
 
     </div>
 
-    <div class="features">
-      <article>
-        <div>👥</div>
-        <h3 data-ar="إدارة العملاء" data-en="Customer Management">إدارة العملاء</h3>
-        <p data-ar="تنظيم بيانات العملاء وتحسين تجربة البيع وخدمة العملاء." data-en="Organize customer data and improve sales and customer service.">
-          تنظيم بيانات العملاء وتحسين تجربة البيع وخدمة العملاء.
-        </p>
-      </article>
-
-      <article>
-        <div>📦</div>
-        <h3 data-ar="إدارة المخزون" data-en="Inventory Management">إدارة المخزون</h3>
-        <p data-ar="تتبع المخزون والمستودعات والمشتريات بسهولة ووضوح." data-en="Track inventory, warehouses, and purchases with ease.">
-          تتبع المخزون والمستودعات والمشتريات بسهولة ووضوح.
-        </p>
-      </article>
-
-      <article>
-        <div>💳</div>
-        <h3 data-ar="الإدارة المالية" data-en="Financial Management">الإدارة المالية</h3>
-        <p data-ar="إدارة الحسابات والفواتير والمدفوعات بتقارير مالية واضحة." data-en="Manage accounts, invoices, and payments with clear financial reports.">
-          إدارة الحسابات والفواتير والمدفوعات بتقارير مالية واضحة.
-        </p>
-      </article>
-
-      <article>
-        <div>📊</div>
-        <h3 data-ar="التقارير والتحليلات" data-en="Reports & Analytics">التقارير والتحليلات</h3>
-        <p data-ar="لوحات تحكم ومؤشرات فورية تساعدك على اتخاذ القرار." data-en="Dashboards and live indicators that support better decisions.">
-          لوحات تحكم ومؤشرات فورية تساعدك على اتخاذ القرار.
-        </p>
-      </article>
-    </div>
-
     <div class="stats-compliance-section">
 
       <div class="stats-line">
@@ -1004,21 +970,35 @@ main .container,
     margin-top: 6px;
   }
   .info-side {
-    padding: clamp(12px, 1.8vw, 22px) clamp(18px, 2.5vw, 32px);
-    gap: 12px;
-    justify-content: space-between;
+    min-height: 100vh;
+    padding: clamp(20px, 2.4vw, 34px) clamp(24px, 3vw, 42px);
+    gap: clamp(22px, 3vh, 36px);
+    justify-content: center;
+  }
+  .hero-layout {
+    margin-top: auto;
+  }
+  .stats-compliance-section {
+    margin-top: 0;
+    margin-bottom: auto;
+    padding-top: 0;
+    gap: clamp(22px, 2.8vh, 32px);
+  }
+  .stats-line {
+    min-height: auto;
+    padding: 8px 0;
+  }
+  .compliance-panel {
+    padding: clamp(20px, 2.4vh, 28px) clamp(24px, 3.5vw, 48px);
+  }
+  .compliance-title {
+    margin-bottom: 18px;
   }
   .hero {
     gap: clamp(18px, 2.5vw, 36px);
   }
   .hero h1 {
     margin: 8px 0 6px;
-  }
-  .features {
-    gap: 10px;
-  }
-  .features article {
-    padding: 12px 12px;
   }
   .stats {
     padding: 12px;

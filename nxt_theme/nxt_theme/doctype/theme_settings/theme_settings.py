@@ -243,12 +243,18 @@ ARABIC_TO_ENGLISH_WS = {
 	"الموقع": "Website",
 	"الموقع الإلكتروني": "Website",
 	"الأدوات": "Tools",
+	"البناء": "Build",
 	"الإعدادات": "ERPNext Settings",
 	"إعدادات ERPNext": "ERPNext Settings",
+	"إعدادات البرنامج": "ERPNext Settings",
+	"اعدادات البرنامج": "ERPNext Settings",
+	"Settings": "ERPNext Settings",
 	"التكامل": "ERPNext Integrations",
 	"التكاملات": "ERPNext Integrations",
+	"Integrations": "ERPNext Integrations",
 	"التقارير المالية": "Financial Reports",
 	"تقارير المحاسبة": "Financial Reports",
+	"Accounting Reports": "Financial Reports",
 	"الذمم الدائنة": "Payables",
 	"الذمم المدينة": "Receivables",
 	"الضرائب والمزايا": "Tax & Benefits",
@@ -373,7 +379,7 @@ def get_default_workspace_mappings_data():
 		("Performance", "Performance"),
 		("Recruitment", "Recruitment"),
 		("Employee Lifecycle", "Employee Lifecycle"),
-		("Shift & Attendance", "Shift _ Attendance"),
+		("Shift & Attendance", "Shift & Attendance"),
 		("Manufacturing", "Manufacturing"),
 		("Projects", "Projects"),
 		("Quality", "Quality"),
@@ -381,9 +387,10 @@ def get_default_workspace_mappings_data():
 		("Users", "Users"),
 		("Website", "Website"),
 		("Tools", "Tools"),
-		("Settings", "ERPNext Settings"),
-		("Integrations", "ERPNext Integrations"),
-		("Accounting Reports", "Financial Reports"),
+		("ERPNext Settings", "ERPNext Settings"),
+		("ERPNext Integrations", "ERPNext Integrations"),
+		("Integrations", "Integrations"),
+		("Financial Reports", "Financial Reports"),
 		("Payables", "Payables"),
 		("Receivables", "Receivables"),
 		("Tax & Benefits", "Tax & Benefits"),
@@ -418,15 +425,17 @@ def get_default_workspace_mappings_data():
 		default_pairs[0] = ("Home", "Healthcare")
 
 	mappings = []
+	seen_workspaces = set()
 	for ws, block in default_pairs:
 		target_ws = get_actual_workspace_name(ws)
-		if not target_ws:
+		if not target_ws or target_ws in seen_workspaces:
 			continue
+		seen_workspaces.add(target_ws)
 
 		mappings.append({
 			"workspace": target_ws,
 			"custom_block_name": block,
-			"icon": DEFAULT_WORKSPACE_ICONS.get(ws, "layout-grid"),
+			"icon": DEFAULT_WORKSPACE_ICONS.get(target_ws) or DEFAULT_WORKSPACE_ICONS.get(ws, "layout-grid"),
 			"enabled": 1,
 		})
 
