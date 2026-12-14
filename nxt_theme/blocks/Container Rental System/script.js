@@ -171,11 +171,18 @@
       "Reports",
       [
         [
-          "Alerts & Reports",
-          "📊",
+          "Container Reports",
+          "📦",
           [
             "Overdue Containers Report",
             "General Containers Report",
+            "Invoiced Orders Follow-up Report"
+          ]
+        ],
+        [
+          "Alerts & Reports",
+          "📊",
+          [
             "Driver Commissions Report",
             "Maintenance Report",
             "Employee Alerts Report",
@@ -203,6 +210,7 @@
     "Monthly Invoices Report",
     "Overdue Containers Report",
     "General Containers Report",
+    "Invoiced Orders Follow-up Report",
     "Driver Commissions Report",
     "Maintenance Report",
     "Employee Alerts Report",
@@ -253,6 +261,8 @@
     "Rental Branch": "فرع التأجير",
     "Container Classification": "تصنيف الحاويات",
 
+    "Container Reports": "تقارير الحاويات",
+    "Invoiced Orders Follow-up Report": "تقرير متابعة الطلبات المفوترة",
     "Alerts & Reports": "التنبيهات والتقارير",
     "Overdue Containers Report": "تقرير الحاويات المتأخرة",
     "General Containers Report": "تقرير الحاويات العام",
