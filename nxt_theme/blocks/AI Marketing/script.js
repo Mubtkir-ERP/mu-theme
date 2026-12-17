@@ -267,7 +267,7 @@
       name: "AI Marketing Settings",
       labelAr: "إعدادات التسويق الذكي",
       labelEn: "AI Marketing Settings",
-      routeType: "Form",
+      routeType: "List",
       target: "AI Marketing Settings",
     },
   ];
@@ -466,7 +466,7 @@
           name: "AI Marketing Settings",
           labelAr: "إعدادات التسويق الذكي",
           labelEn: "AI Marketing Settings",
-          routeType: "Form",
+          routeType: "List",
           target: "AI Marketing Settings",
           hideDetails: true,
           summaryAr: "ضبط الربط مع n8n، مزودي الذكاء الاصطناعي والصور والفيديو، تنبيهات واتساب، وقواعد الموافقة.",
