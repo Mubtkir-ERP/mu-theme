@@ -52,6 +52,7 @@ DEFAULT_WORKSPACE_ICONS = {
 	"Voucher Management": "banknote",
 	"AI Creator": "bot",
 	"Mubtkir AI Creator": "bot",
+	"AI Marketing": "megaphone",
 }
 
 ARABIC_WORKSPACE_ICONS = {
@@ -117,6 +118,7 @@ ARABIC_WORKSPACE_ICONS = {
 	"السندات": "banknote",
 	"سندات": "banknote",
 	"تطبيق السندات": "banknote",
+	"التسويق الذكي": "megaphone",
 }
 
 ICON_MAP = {

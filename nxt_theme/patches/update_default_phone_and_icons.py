@@ -46,6 +46,7 @@ LUCIDE_WORKSPACE_ICONS = {
 	"Gold Management": "gem",
 	"Healthcare": "heart-pulse",
 	"AI Creator": "bot",
+	"AI Marketing": "megaphone",
 }
 
 def execute():

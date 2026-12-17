@@ -286,6 +286,8 @@ ARABIC_TO_ENGLISH_WS = {
 	"منشئ الذكاء الاصطناعي": "AI Creator",
 	"Mubtkir AI Creator": "AI Creator",
 	"AI Creator": "AI Creator",
+	"التسويق الذكي": "AI Marketing",
+	"AI Marketing": "AI Marketing",
 }
 
 
@@ -406,6 +408,7 @@ def get_default_workspace_mappings_data():
 		("Healthcare", "Healthcare"),
 		("Voucher Entries", "Voucher Management"),
 		("AI Creator", "AI Creator"),
+		("AI Marketing", "AI Marketing"),
 	]
 
 	# التحقق من نشاط العميل بالنسبة للرئيسية Home
