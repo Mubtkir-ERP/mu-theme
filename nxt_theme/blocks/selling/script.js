@@ -203,6 +203,16 @@
         ],
 
         [
+          "Loyalty System",
+          "🎁",
+          [
+            "Loyalty Program",
+            "Loyalty Point Entry",
+            "Customer Acquisition and Loyalty"
+          ]
+        ],
+
+        [
           "Settings",
           "⚙️",
           [
@@ -308,6 +318,9 @@
     // المربع ٤: الإعدادات
     "Settings": "الإعدادات",
     "Promotions & Marketing": "العروض والتسويق",
+    "Loyalty System": "نظام الولاء",
+    "Loyalty Program": "برنامج الولاء",
+    "Loyalty Point Entry": "قيد نقاط الولاء",
     "Additional Reports": "تقارير إضافية",
     "Selling Settings": "إعدادات المبيعات",
     "Terms and Conditions Template": "قالب الشروط والأحكام",
@@ -386,6 +399,42 @@
   ───────────────────────────────────────── */
 
   const itemDescriptions = {
+    "Loyalty Program": {
+      icon: "🎁",
+      summaryAr: "إعداد برامج الولاء للعملاء وتحديد شرائح النقاط، معامل التحويل للعملة، مدة صلاحية النقاط، وحساب مصروف الولاء.",
+      summaryEn: "Configure customer loyalty programs, tier rules, currency conversion factor, point expiry, and expense accounts.",
+      stepsAr: [
+        "اضغط «برنامج ولاء جديد»",
+        "أدخل اسم البرنامج ونوعه (شريحة واحدة أو شرائح متعددة)",
+        "حدد شرائح الولاء والحد الأدنى للإنفاق ومعامل كسب النقاط",
+        "حدد معامل التحويل عند الاستبدال وحساب مصروفات الولاء",
+        "ربط البرنامج بالعملاء من ملف العميل ثم اضغط «حفظ»"
+      ],
+      stepsEn: [
+        "Click «New Loyalty Program»",
+        "Enter program name and type (Single Tier or Multiple Tiers)",
+        "Define loyalty tiers, minimum spent, and collection factor",
+        "Set conversion factor for redemption and loyalty expense account",
+        "Assign the program to customers and click «Save»"
+      ]
+    },
+
+    "Loyalty Point Entry": {
+      icon: "⭐",
+      summaryAr: "سجل متابعة نقاط الولاء المكتسبة والمستبدلة والمنتهية الصلاحية لكل عميل ومرتبطة بفواتير المبيعات.",
+      summaryEn: "Track earned, redeemed, and expired loyalty points per customer linked to sales invoices.",
+      stepsAr: [
+        "افتح سجل قيود نقاط الولاء لاستعراض النقاط المكتسبة والمستبدلة",
+        "يمكنك التصفية حسب العميل أو برنامج الولاء أو الفاتورة",
+        "تحقق من رصيد النقاط المتاحة وتاريخ انتهاء صلاحيتها"
+      ],
+      stepsEn: [
+        "Open Loyalty Point Entry list to review earned and redeemed points",
+        "Filter by Customer, Loyalty Program, or Sales Invoice",
+        "Verify available point balances and expiry dates"
+      ]
+    },
+
     // ═══ المبيعات ═══
     "Customer": {
       icon: "👥",
