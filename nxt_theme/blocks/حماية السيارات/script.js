@@ -59,6 +59,11 @@
     frappe.set_route("List", doctype);
   }
 
+  function openReport(reportName) {
+    if (!window.frappe || typeof frappe.set_route !== "function") return;
+    frappe.set_route("query-report", reportName);
+  }
+
   /* =========================================================
      1. بطاقات الإحصائيات (نظرة عامة)
   ========================================================= */
@@ -296,6 +301,67 @@
           ]
         }
       ]
+    },
+    {
+      titleAr: "التقارير",
+      titleEn: "Reports",
+      icon: "📊",
+      items: [
+        {
+          report: "Vehicle Waiting Screen",
+          icon: "📺",
+          labelAr: "شاشة انتظار العملاء",
+          labelEn: "Vehicle Waiting Screen",
+          summaryAr: "شاشة عرض للعملاء في صالة الانتظار تُظهر اسم العميل ونوع السيارة وحالة الطلب بألوان واضحة مع تحديث تلقائي.",
+          summaryEn: "Customer-facing lounge display showing customer name, vehicle type, and color-coded order status with auto-refresh.",
+          stepsAr: [
+            "افتح التقرير على شاشة العرض",
+            "اضغط زر «وضع الشاشة الكبيرة» لإخفاء القوائم وتكبير الخط",
+            "يتم تحديث الحالات تلقائياً كل 30 ثانية"
+          ],
+          stepsEn: [
+            "Open the report on the lounge screen",
+            "Click «TV Display Mode» for fullscreen view",
+            "Statuses auto-refresh every 30 seconds"
+          ]
+        },
+        {
+          report: "Vehicle Reception Summary",
+          icon: "📈",
+          labelAr: "تقرير متابعة الطلبات والإحصائيات",
+          labelEn: "Vehicle Reception Summary",
+          summaryAr: "تقرير تفصيلي يعرض إحصائيات الطلبات في الأعلى مع رقم الطلب، التاريخ، العميل، السيارة، الحالة، الخدمات، الموظف المسؤول، وحالة الفوترة.",
+          summaryEn: "Detailed operations report with KPI summary cards, order details, selected services, officer, and billing status.",
+          stepsAr: [
+            "حدد الفترة أو الحالة أو حالة الفوترة",
+            "راجع الإحصائيات السريعة أعلى التقرير",
+            "افتح أي طلب أو فاتورة مباشرة من الجدول"
+          ],
+          stepsEn: [
+            "Filter by date, status, or billing status",
+            "Review top KPI summary cards",
+            "Open any reception or invoice directly from the table"
+          ]
+        },
+        {
+          report: "Due Maintenance Visits",
+          icon: "🛠️",
+          labelAr: "تقرير متابعة الصيانة الدورية المستحقة",
+          labelEn: "Due Maintenance Visits",
+          summaryAr: "متابعة مواعيد الصيانة الدورية المجدولة والمتأخرة للعملاء للتواصل معهم والحفاظ على شروط الضمان.",
+          summaryEn: "Track scheduled and overdue customer maintenance visits to follow up and maintain warranty terms.",
+          stepsAr: [
+            "حدد نطاق التواريخ وحالة الزيارة",
+            "تظهر الزيارات المتأخرة باللون الأحمر",
+            "تواصل مع العميل عبر رقم الجوال الظاهر في التقرير"
+          ],
+          stepsEn: [
+            "Filter by date range and visit status",
+            "Overdue visits are highlighted in red",
+            "Contact the customer using the mobile number shown"
+          ]
+        }
+      ]
     }
   ];
 
@@ -382,7 +448,8 @@
                     <button
                       type="button"
                       class="erp-link"
-                      data-route-doctype="${escapeHtml(item.doctype)}"
+                      data-route-doctype="${escapeHtml(item.doctype || "")}"
+                      data-route-report="${escapeHtml(item.report || "")}"
                     >
                       <span class="erp-link-text">${escapeHtml(isArabic ? item.labelAr : item.labelEn)}</span>
                       <span class="erp-link-arrow">${isArabic ? "←" : "→"}</span>
@@ -412,9 +479,14 @@
         return;
       }
 
-      const routeBtn = event.target.closest("[data-route-doctype]");
+      const routeBtn = event.target.closest("[data-route-doctype], [data-route-report]");
       if (routeBtn) {
-        openList(routeBtn.getAttribute("data-route-doctype"));
+        const reportName = routeBtn.getAttribute("data-route-report");
+        if (reportName) {
+          openReport(reportName);
+        } else {
+          openList(routeBtn.getAttribute("data-route-doctype"));
+        }
         return;
       }
 
