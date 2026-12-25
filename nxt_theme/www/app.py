@@ -113,22 +113,29 @@ def get_company_switcher_context():
 		return {"enabled": False}
 
 	try:
-		# get_list يحترم User Permissions على Company، فلا يرى إلا شركاته المسموح بها
-		companies = frappe.get_list("Company", pluck="name", order_by="name")
+		from nxt_theme.api.company_switcher import (
+			ALL_COMPANIES,
+			DEFAULT_KEY,
+			get_user_switcher_companies,
+		)
+
+		companies, restricted = get_user_switcher_companies(user)
 		if not companies:
 			return {"enabled": False}
 
-		current = frappe.defaults.get_user_default("company")
-		restricted = bool(
-			frappe.db.exists("User Permission", {"user": user, "allow": "Company"})
-		)
+		current = frappe.db.get_value(
+			"DefaultValue", {"parent": user, "defkey": DEFAULT_KEY}, "defvalue"
+		) or ALL_COMPANIES
+
+		if current != ALL_COMPANIES and current not in companies:
+			current = ALL_COMPANIES
 
 		return {
 			"enabled": True,
-			"current": current or "ALL",
-			"current_label": current or "",
+			"current": current,
+			"current_label": "" if current == ALL_COMPANIES else current,
 			"restricted": 1 if restricted else 0,
-			"show_all": 0 if restricted else 1,
+			"show_all": 1 if (not restricted or len(companies) > 1) else 0,
 			"companies": companies,
 		}
 	except Exception:
