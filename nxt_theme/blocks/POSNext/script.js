@@ -170,6 +170,7 @@
     "POS Printer": "طابعات نقاط البيع",
     "POS Settings": "إعدادات نقاط البيع",
     "Sales vs Shifts Report": "تقرير المبيعات مقابل الورديات",
+    "Shift Sales": "مبيعات الوردية",
     "Sales Invoice with Payment": "فواتير المبيعات حسب طريقة الدفع",
     "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
     "Cashier Performance Report": "تقرير أداء الكاشير",
@@ -189,6 +190,7 @@
   ========================================================= */
   const reportNames = new Set([
     "Sales vs Shifts Report",
+    "Shift Sales",
     "Sales Invoice with Payment",
     "Payments and Cash Control Report",
     "Cashier Performance Report",
@@ -393,6 +395,13 @@
       labelEn: "Products",
       type: "route",
       doctype: "Item"
+    },
+    {
+      name: "Shift Sales",
+      labelAr: "مبيعات الوردية",
+      labelEn: "Shift Sales",
+      type: "report",
+      report: "Shift Sales"
     }
   ];
 
@@ -466,6 +475,7 @@
           "📊",
           [
             "Sales vs Shifts Report",
+            "Shift Sales",
             "Sales Invoice with Payment",
             "Cashier Performance Report"
           ]
@@ -889,6 +899,8 @@
 
       if (shortcut.type === "pos") {
         openPOS();
+      } else if (shortcut.type === "report") {
+        openRoute(shortcut.report || shortcut.name);
       } else {
         openRoute(shortcut.doctype);
       }
