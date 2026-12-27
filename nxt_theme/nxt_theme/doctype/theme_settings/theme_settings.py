@@ -288,6 +288,8 @@ ARABIC_TO_ENGLISH_WS = {
 	"AI Creator": "AI Creator",
 	"التسويق الذكي": "AI Marketing",
 	"AI Marketing": "AI Marketing",
+	"متابعة الاشتراكات": "Subscription Tracking",
+	"Subscription Tracking": "Subscription Tracking",
 }
 
 
@@ -409,6 +411,7 @@ def get_default_workspace_mappings_data():
 		("Voucher Entries", "Voucher Management"),
 		("AI Creator", "AI Creator"),
 		("AI Marketing", "AI Marketing"),
+		("Subscription Tracking", "Subscription Tracking"),
 	]
 
 	# التحقق من نشاط العميل بالنسبة للرئيسية Home

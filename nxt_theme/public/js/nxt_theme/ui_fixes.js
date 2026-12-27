@@ -98,24 +98,10 @@ import { unlockBodyScrollIfNoModal } from "./modal_utils";
 				frappe.confirm(__("Are you sure you want to apply changes to all blocks in the site?"), async function () {
 					frappe.dom.freeze(__("Applying updates to all blocks..."));
 					try {
-						const resp = await fetch("/assets/nxt_theme/blocks/all_blocks.json?v=" + Date.now());
-						const blocks = await resp.json();
-						let count = 0;
-						for (const b of blocks) {
-							await frappe.call({
-								method: "frappe.client.set_value",
-								args: {
-									doctype: "Custom HTML Block",
-									name: b.name || b.custom_block_name,
-									fieldname: {
-										html: b.html,
-										script: b.script,
-										style: b.style,
-									},
-								},
-							});
-							count++;
-						}
+						const res = await frappe.call({
+							method: "nxt_theme.nxt_theme.doctype.theme_settings.theme_settings.sync_custom_html_blocks",
+						});
+						const count = Array.isArray(res.message) ? res.message.length : 0;
 						frappe.dom.unfreeze();
 						frappe.show_alert({ message: __("Successfully updated {0} blocks in the site!", [count]), indicator: "green" });
 						setTimeout(() => location.reload(), 1500);

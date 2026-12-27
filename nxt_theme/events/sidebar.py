@@ -53,6 +53,7 @@ DEFAULT_WORKSPACE_ICONS = {
 	"AI Creator": "bot",
 	"Mubtkir AI Creator": "bot",
 	"AI Marketing": "megaphone",
+	"Subscription Tracking": "repeat",
 }
 
 ARABIC_WORKSPACE_ICONS = {
@@ -119,6 +120,7 @@ ARABIC_WORKSPACE_ICONS = {
 	"سندات": "banknote",
 	"تطبيق السندات": "banknote",
 	"التسويق الذكي": "megaphone",
+	"متابعة الاشتراكات": "repeat",
 }
 
 ICON_MAP = {

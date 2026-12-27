@@ -148,6 +148,9 @@
     "Wallets": "المحافظ الإلكترونية",
     "Hardware & Settings": "الأجهزة والإعدادات",
     "POS Reports": "تقارير نقاط البيع",
+    "Sales & Shift Reports": "تقارير المبيعات والورديات",
+    "Payments & Vouchers Reports": "تقارير المدفوعات والقسائم",
+    "Inventory & System Reports": "تقارير المخزون والنظام",
 
     // DocTypes & Reports
     "POS Opening Shift": "فتح وردية نقطة البيع",
@@ -167,6 +170,7 @@
     "POS Printer": "طابعات نقاط البيع",
     "POS Settings": "إعدادات نقاط البيع",
     "Sales vs Shifts Report": "تقرير المبيعات مقابل الورديات",
+    "Sales Invoice with Payment": "فواتير المبيعات حسب طريقة الدفع",
     "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
     "Cashier Performance Report": "تقرير أداء الكاشير",
     "Inventory Impact and Fast Movers Report": "تقرير أثر المخزون والمنتجات سريعة الحركة",
@@ -185,6 +189,7 @@
   ========================================================= */
   const reportNames = new Set([
     "Sales vs Shifts Report",
+    "Sales Invoice with Payment",
     "Payments and Cash Control Report",
     "Cashier Performance Report",
     "Inventory Impact and Fast Movers Report",
@@ -457,15 +462,28 @@
       "Reports",
       [
         [
-          "POS Reports",
+          "Sales & Shift Reports",
           "📊",
           [
             "Sales vs Shifts Report",
+            "Sales Invoice with Payment",
+            "Cashier Performance Report"
+          ]
+        ],
+        [
+          "Payments & Vouchers Reports",
+          "💳",
+          [
             "Payments and Cash Control Report",
-            "Cashier Performance Report",
-            "Inventory Impact and Fast Movers Report",
             "Prepaid Voucher Report",
-            "Non-Taxable Delivery and Charges Report",
+            "Non-Taxable Delivery and Charges Report"
+          ]
+        ],
+        [
+          "Inventory & System Reports",
+          "⚙️",
+          [
+            "Inventory Impact and Fast Movers Report",
             "Offline Sync and System Health Report"
           ]
         ]
