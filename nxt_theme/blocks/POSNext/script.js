@@ -170,7 +170,7 @@
     "POS Printer": "طابعات نقاط البيع",
     "POS Settings": "إعدادات نقاط البيع",
     "Sales vs Shifts Report": "تقرير المبيعات مقابل الورديات",
-    "Sales Invoice with Payment": "فواتير المبيعات حسب طريقة الدفع",
+    "Sales Invoice with Payment": "المبيعات حسب طريقة الدفع",
     "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
     "Cashier Performance Report": "تقرير أداء الكاشير",
     "Inventory Impact and Fast Movers Report": "تقرير أثر المخزون والمنتجات سريعة الحركة",
@@ -179,8 +179,12 @@
     "Offline Sync and System Health Report": "تقرير المزامنة وصحة النظام"
   };
 
+  const englishLabels = {
+    "Sales Invoice with Payment": "Sales by Payment Method"
+  };
+
   function translate(key) {
-    if (!isArabic) return key;
+    if (!isArabic) return englishLabels[key] || key;
     return arabicFallback[key] || key;
   }
 
