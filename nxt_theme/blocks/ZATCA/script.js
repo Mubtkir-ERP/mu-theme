@@ -128,9 +128,9 @@
 
     step: 3,
 
-    action: "form",
+    action: "auto",
 
-    doctype: "ZATCA Phase 2 Business Settings",
+    doctype: "ZATCA Business Setting",
 
 
 
@@ -528,7 +528,7 @@
 
             "ZATCA Phase 1 Business Settings",
 
-            "ZATCA Phase 2 Business Settings",
+            "ZATCA Business Setting",
 
             "ZATCA EGS",
 
@@ -652,7 +652,7 @@
 
 
 
-    "ZATCA Phase 2 Business Settings":
+    "ZATCA Business Setting":
 
       "إعدادات المرحلة الثانية زاتكا",
 
@@ -745,8 +745,6 @@
   const singleDocs = new Set([
 
     "ZATCA Phase 1 Business Settings",
-
-    "ZATCA Phase 2 Business Settings",
 
     "ZATCA Invoice Counting Settings"
 
@@ -858,7 +856,7 @@
       ]
     },
 
-    "ZATCA Phase 2 Business Settings": {
+    "ZATCA Business Setting": {
       icon: "2️⃣",
       summaryAr: "إعدادات المرحلة الثانية للربط والتكامل المباشر مع منصة فاتورة (FATOORA).",
       summaryEn: "Configure Phase 2 integration settings for real-time clearance and reporting with FATOORA.",
@@ -870,7 +868,7 @@
         "حفظ الإعدادات واختبار الاتصال للتحقق من نجاح الربط مع خوادم الهيئة"
       ],
       stepsEn: [
-        "Open ZATCA Phase 2 Business Settings and select target company",
+        "Open ZATCA Business Setting and select target company",
         "Choose environment mode (Sandbox testing or Production live)",
         "Enter One-Time Password (OTP) generated from FATOORA portal",
         "Enable integration options for Standard and Simplified tax invoices",
@@ -1371,6 +1369,11 @@
 
 
 
+
+        if (card.action === "auto") {
+          openRoute(card.doctype);
+          return;
+        }
 
         if (card.action === "form") {
 
@@ -2151,8 +2154,6 @@
 
     if (singleDocs.has(name)) {
 
-
-
       frappe.set_route(
 
         "Form",
@@ -2161,15 +2162,20 @@
 
       );
 
-
-
       return;
 
     }
 
+    const matchedSingle = Array.isArray(window.frappe?.boot?.single_types)
+      ? window.frappe.boot.single_types.find(
+          t => String(t).toLowerCase() === String(name).toLowerCase()
+        )
+      : null;
 
-
-
+    if (matchedSingle) {
+      frappe.set_route("Form", matchedSingle);
+      return;
+    }
 
     frappe.set_route(
 

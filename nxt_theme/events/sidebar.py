@@ -107,6 +107,8 @@ ARABIC_WORKSPACE_ICONS = {
 	"حجوزات الحفلات": "calendar-days",
 	"نقاط البيع": "receipt",
 	"نقطة البيع": "receipt",
+	"إعدادات الزكاة": "receipt",
+	"اعدادات الزكاة": "receipt",
 	"واتساب": "message-circle",
 	"الواتس": "message-circle",
 	"الواتساب": "message-circle",

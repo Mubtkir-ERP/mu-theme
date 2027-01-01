@@ -681,7 +681,7 @@
         {
           doctype: "Stock Entry",
           icon: "🔄",
-          labelAr: "قيد مخزون",
+          labelAr: "قيد مخزني",
           labelEn: "Stock Entry",
 
           cf: {},

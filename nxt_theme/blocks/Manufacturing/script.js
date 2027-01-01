@@ -232,7 +232,7 @@
 
     "Work Order": "أمر العمل",
     "Production Plan": "خطة الإنتاج",
-    "Stock Entry": "قيد المخزون للإنتاج",
+    "Stock Entry": "قيد مخزني",
     "Job Card": "بطاقة العمل",
     "Downtime Entry": "تسجيل توقف العمل",
 

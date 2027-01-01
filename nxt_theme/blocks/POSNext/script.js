@@ -171,7 +171,7 @@
     "POS Settings": "إعدادات نقاط البيع",
     "Sales vs Shifts Report": "تقرير المبيعات مقابل الورديات",
     "Shift Sales": "مبيعات الوردية",
-    "Sales Invoice with Payment": "فواتير المبيعات حسب طريقة الدفع",
+    "Sales Invoice with Payment": "تقرير المبيعات حسب طريقة الدفع",
     "Payments and Cash Control Report": "تقرير المدفوعات والرقابة النقدية",
     "Cashier Performance Report": "تقرير أداء الكاشير",
     "Inventory Impact and Fast Movers Report": "تقرير أثر المخزون والمنتجات سريعة الحركة",

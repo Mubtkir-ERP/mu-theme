@@ -269,6 +269,8 @@ ARABIC_TO_ENGLISH_WS = {
 	"حجوزات الحفلات": "Party Bookings",
 	"نقاط البيع": "POSNext",
 	"نقطة البيع": "POSNext",
+	"إعدادات الزكاة": "ZATCA",
+	"اعدادات الزكاة": "ZATCA",
 	"واتساب": "Whatsapp",
 	"الواتس": "Whatsapp",
 	"الواتساب": "Whatsapp",
